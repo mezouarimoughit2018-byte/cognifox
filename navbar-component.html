@@ -1,0 +1,105 @@
+<!-- NAVBAR COMPONENT -->
+<header id="navbar" class="navbar fixed top-0 left-0 w-full z-50 transition-all duration-300 py-6 bg-transparent">
+    <div class="w-full pl-0 pr-2 md:px-6 flex justify-between items-center relative z-50">
+
+        <!-- 1. LOGO (Left) -->
+        <a href="index.html" class="logo flex items-center gap-2 z-50 relative -ml-4 md:ml-0">
+            <img src="images/logo.png" alt="Cognifox Logo" class="h-24 w-auto">
+        </a>
+
+        <!-- 2. DESKTOP NAV LINKS (Middle, > 1280px) -->
+        <ul
+            class="nav-links hidden xl:flex items-center gap-12 list-none z-50 bg-white/[0.08] px-16 py-3 rounded-full border border-white/10 backdrop-blur-md">
+            <li>
+                <a href="index.html"
+                    class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">home
+                    page</a>
+            </li>
+            <li class="dropdown-parent group relative">
+                <a href="#"
+                    class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide flex items-center gap-1 py-2 cursor-pointer">
+                    Services
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="opacity-70 group-hover:rotate-180 transition-transform duration-200">
+                        <path d="m6 9 6 6 6-6" />
+                    </svg>
+                </a>
+                <!-- Dropdown Menu -->
+                <ul class="dropdown-menu">
+                    <li><a href="service-voice-ai.html">Voice AI Agents</a></li>
+                    <li><a href="chat-bot.html">Chat Bots</a></li>
+                    <li><a href="automation.html">Workflow Automation</a></li>
+                    <li><a href="web-development.html">Web Development</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="About Us.html"
+                    class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">About
+                    Us</a>
+            </li>
+            <li>
+                <a href="blog.html"
+                    class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">Insights</a>
+            </li>
+            <li>
+                <a href="FAQ.html"
+                    class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">FAQ</a>
+            </li>
+        </ul>
+
+        <!-- 3. RIGHT SIDE: Contact Button & Hamburger -->
+        <div class="flex items-center gap-4 z-50 nav-right-alignment">
+
+            <!-- Language Switcher -->
+            <div
+                class="flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-2 py-1 backdrop-blur-sm mr-2">
+                <a href="index.html"
+                    class="text-[10px] font-bold tracking-tighter text-white bg-white/10 rounded-full px-2 py-1">EN</a>
+                <a href="fr/index.html"
+                    class="text-[10px] font-medium tracking-tighter text-white/50 hover:text-white transition-colors px-2 py-1">FR</a>
+            </div>
+
+            <!-- Contact Us Button (Always Visible) -->
+            <div class="nav-actions flex items-center">
+                <a href="contact.html"
+                    class="bg-white text-black px-8 py-3 rounded-full text-base font-bold hover:bg-gray-200 transition-transform active:scale-95 shadow-lg">
+                    Contact Us
+                </a>
+            </div>
+
+            <!-- Hamburger Button (Visible < 1536px) -->
+            <button id="mobile-menu-btn" class="hamburger-menu xl:hidden text-white focus:outline-none relative"
+                aria-label="Toggle Menu">
+                <svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="6" x2="20" y2="6"></line>
+                    <line x1="4" y1="18" x2="20" y2="18"></line>
+                </svg>
+                <svg id="icon-close" class="hidden" xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M18 6 6 18"></path>
+                    <path d="m6 6 12 12"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- 5. MOBILE FULLSCREEN MENU OVERLAY (PREMIUM) -->
+    <div id="mobile-menu" class="mobile-menu-overlay">
+        <button class="mobile-menu-close" aria-label="Close Menu">&times;</button>
+        <nav class="mobile-nav-links">
+            <a href="index.html" class="mobile-link">Home Page</a>
+            <a href="service-voice-ai.html" class="mobile-link">Voice AI Agents</a>
+            <a href="chat-bot.html" class="mobile-link">Chat Bots</a>
+            <a href="automation.html" class="mobile-link">Workflow Automation</a>
+            <a href="web-development.html" class="mobile-link">Web Development</a>
+            <a href="About Us.html" class="mobile-link">About Us</a>
+            <a href="blog.html" class="mobile-link">Insights</a>
+            <a href="FAQ.html" class="mobile-link">FAQ</a>
+            <a href="contact.html" class="mobile-link mobile-contact-btn">Contact Us</a>
+        </nav>
+    </div>
+</header>

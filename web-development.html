@@ -1,0 +1,1883 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="High-performance web development and digital ecosystems. We design and build websites that convert, scale, and lead your industry.">
+    <meta name="keywords" content="Web Development, Web Design, Next.js, React, Digital Ecosystems, Cognifox">
+    <meta name="author" content="Cognifox">
+    <link rel="alternate" hreflang="x-default" href="https://cognifoxai.com/">
+    <link rel="alternate" hreflang="en" href="https://cognifoxai.com/">
+    <meta property="og:title" content="Web Development & Digital Ecosystems | Cognifox">
+    <meta property="og:description" content="Build your digital foundation with high-performance web solutions.">
+    <meta property="og:image" content="https://cognifoxai.com/images/logoweb.png">
+    <meta property="og:url" content="https://cognifoxai.com/web-development.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/logoweb.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/logoweb.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/logoweb.png">
+    <link rel="shortcut icon" href="/images/logoweb.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "url": "https://cognifoxai.com",
+      "logo": "https://cognifoxai.com/images/logoweb.png",
+      "name": "Cognifox"
+    }
+    </script>
+    <title>Web Development | Cognifox</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Encode+Sans:wdth,wght@100..125,100..900&family=Montserrat:wght@400;700;800&family=Open+Sans:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=6">
+    <link rel="stylesheet" href="css/mobile-nav.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DRGJGGBXQX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-DRGJGGBXQX');
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #010102 !important;
+            color: #fff;
+        }
+
+        .hero {
+            position: relative;
+            background: #000;
+            overflow: hidden !important;
+        }
+
+        .hero-video-bg {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+            opacity: 0.6;
+            /* Slight transparency for readability */
+        }
+
+
+        .hero .hr-title {
+            background: none !important;
+            -webkit-text-fill-color: #ffffff !important;
+            color: #ffffff !important;
+            background-clip: unset !important;
+        }
+
+        /* Showcase Section Styles */
+        .showcase-section {
+            background: #000;
+            padding: 100px 0;
+            overflow: visible;
+        }
+
+        .showcase-title {
+            text-align: center;
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-family: 'Encode Sans', sans-serif;
+            color: #fff;
+            margin-bottom: 50px;
+            font-weight: 500;
+        }
+
+        .showcase-title span {
+            color: #040501;
+            /* Lime dot */
+        }
+
+        .horizontal-scroll-container {
+            position: relative;
+            height: 400vh;
+            /* Determines the scroll distance */
+        }
+
+        .sticky-wrapper {
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .scroll-list {
+            display: flex;
+            gap: 40px;
+            padding: 0 100px;
+            will-change: transform;
+        }
+
+        .showcase-item {
+            flex: 0 0 1100px;
+            /* Significantly larger */
+            transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+
+        .mockup-wrapper {
+            position: relative;
+            /* Added for absolute positioning of info */
+            background: #000;
+            border-radius: 0;
+            padding: 0;
+            border: none;
+            box-shadow: 0 50px 100px rgba(0, 0, 0, 0.8);
+            margin-bottom: 30px;
+            overflow: hidden;
+        }
+
+        .mockup-wrapper img {
+            width: 100%;
+            height: auto;
+            border-radius: 0;
+            display: block;
+            filter: grayscale(0.1);
+            transition: filter 0.3s ease, transform 0.5s ease;
+        }
+
+        .showcase-item:hover .mockup-wrapper img {
+            filter: grayscale(0);
+            transform: scale(1.02);
+        }
+
+
+
+        @media (max-width: 1024px) {
+            .showcase-item {
+                flex: 0 0 600px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .showcase-item {
+                flex: 0 0 85vw;
+                /* Small adjustment for mobile */
+            }
+
+            .scroll-list {
+                padding: 0 20px;
+            }
+        }
+
+        /* Web3 Video/Image Showcase Section */
+        .web3-showcase-section {
+            background: #000;
+            padding: 120px 0;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .web3-container {
+            max-width: 1500px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 80px;
+        }
+
+        .web3-content {
+            flex: 1.1;
+            max-width: 650px;
+        }
+
+        .web3-content h2 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(3rem, 5vw, 3.8rem);
+            font-weight: 800;
+            color: #fff;
+            line-height: 1.1;
+            margin-bottom: 25px;
+            letter-spacing: -0.04em;
+        }
+
+        .web3-content .description {
+            font-size: 1.2rem;
+            color: #a1a1a6;
+            line-height: 1.6;
+            margin-bottom: 50px;
+            max-width: 100%;
+        }
+
+        .web3-feats {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .web3-feat-item {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .web3-feat-icon {
+            width: 24px;
+            height: 24px;
+            color: #fff;
+            flex-shrink: 0;
+            margin-top: 4px;
+        }
+
+        .web3-feat-text h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 8px;
+            letter-spacing: -0.02em;
+        }
+
+        .web3-feat-text p {
+            font-size: 1.05rem;
+            color: #a1a1a6;
+            line-height: 1.5;
+            max-width: 100%;
+        }
+
+        .web3-container.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .web3-visual {
+            flex: 1.4;
+            position: relative;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .web3-container.reverse .web3-visual {
+            justify-content: flex-start;
+        }
+
+        /* First section remains massive */
+        .web3-container.special-showcase {
+            max-width: 1600px;
+            gap: 60px;
+        }
+
+        .web3-container.special-showcase .web3-content {
+            flex: 0.9;
+        }
+
+        .web3-container.special-showcase .web3-visual {
+            flex: 1.6;
+        }
+
+        @media (min-width: 1101px) {
+            .web3-container.special-showcase .web3-image-wrapper {
+                transform: translateX(100px);
+            }
+        }
+
+        .web3-image-wrapper {
+            position: relative;
+            width: 100%;
+        }
+
+        .web3-image-wrapper img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            /* Default fade on right (for text-left layouts) */
+            -webkit-mask-image: linear-gradient(to right, rgba(0, 0, 0, 1) 60%, rgba(0, 0, 0, 0) 100%);
+            mask-image: linear-gradient(to right, rgba(0, 0, 0, 1) 60%, rgba(0, 0, 0, 0) 100%);
+        }
+
+        .web3-container.reverse .web3-image-wrapper img {
+            /* Fade on left for reversed section (text-right layouts) */
+            -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 60%, rgba(0, 0, 0, 0) 100%);
+            mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 60%, rgba(0, 0, 0, 0) 100%);
+        }
+
+        /* Mockup Stack styling for multi-image visuals */
+        .mock-stack-wrapper {
+            position: relative;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .stack-sub {
+            position: absolute !important;
+            width: 22% !important;
+            bottom: -15px;
+            right: -15px;
+            border-radius: 12px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+            z-index: 2;
+            border: 3px solid #000;
+            transform: none !important;
+            transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+            -webkit-mask-image: none !important;
+            mask-image: none !important;
+        }
+
+        .web3-visual:hover .stack-main {
+            transform: scale(1.02) translateY(-5px);
+        }
+
+        .web3-visual:hover .stack-sub {
+            transform: translate(-5px, -8px) scale(1.04) !important;
+        }
+
+        /* REVEAL ANIMATIONS */
+        .reveal-up {
+            transform: translateY(30px);
+            opacity: 0;
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal-left {
+            transform: translateX(-30px);
+            opacity: 0;
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal-right {
+            transform: translateX(30px);
+            opacity: 0;
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal-blur {
+            filter: blur(10px);
+            opacity: 0;
+            transition: all 0.8s ease;
+        }
+
+        .is-visible .reveal-up,
+        .is-visible .reveal-left,
+        .is-visible .reveal-right,
+        .is-visible .reveal-blur,
+        .animate-on-scroll.is-visible {
+            transform: translate(0, 0) !important;
+            opacity: 1 !important;
+            filter: blur(0) !important;
+        }
+
+        @media (max-width: 1100px) {
+            .web3-container {
+                flex-direction: column !important;
+                text-align: center !important;
+                gap: 40px !important;
+                padding: 0 20px !important;
+            }
+
+            .web3-content {
+                order: 1 !important;
+                max-width: 100% !important;
+                display: flex !important;
+                flex-direction: column !important;
+                align-items: center !important;
+            }
+
+            .web3-content h2 {
+                font-size: 2.4rem !important;
+                margin-bottom: 20px !important;
+            }
+
+            .web3-content .description {
+                font-size: 1.05rem !important;
+                margin-bottom: 30px !important;
+            }
+
+            .web3-visual {
+                order: 2 !important;
+                width: 100% !important;
+                display: flex !important;
+                justify-content: center !important;
+                padding: 10px 0 40px !important;
+                min-height: auto !important;
+                opacity: 1 !important;
+                transform: none !important;
+            }
+
+            .web3-container.special-showcase .web3-image-wrapper {
+                transform: none !important;
+            }
+
+            .web3-image-wrapper,
+            .mock-stack-wrapper {
+                width: 100% !important;
+                max-width: 450px !important;
+                position: relative !important;
+            }
+
+            .web3-image-wrapper img,
+            .stack-main {
+                -webkit-mask-image: none !important;
+                mask-image: none !important;
+                opacity: 1 !important;
+                width: 100% !important;
+                height: auto !important;
+                display: block !important;
+                border: 1px solid rgba(255, 255, 255, 0.1) !important;
+                border-radius: 12px !important;
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4) !important;
+            }
+
+            .web3-feats {
+                align-items: center !important;
+                width: 100% !important;
+                gap: 30px !important;
+            }
+
+            .web3-feat-item {
+                flex-direction: column !important;
+                align-items: center !important;
+                text-align: center !important;
+                gap: 12px !important;
+            }
+
+            .web3-feat-icon {
+                margin: 0 !important;
+                color: #fff !important;
+            }
+
+            .web3-feat-text h4 {
+                font-size: 1.25rem !important;
+                margin-bottom: 5px !important;
+            }
+
+            .web3-feat-text p {
+                font-size: 0.95rem !important;
+                color: #888 !important;
+            }
+
+            /* Stack sub-image for mobile */
+            .stack-sub {
+                display: block !important;
+                width: 30% !important;
+                height: auto !important;
+                position: absolute !important;
+                bottom: -20px !important;
+                right: -10px !important;
+                z-index: 10 !important;
+                transform: none !important;
+                border: 2px solid #000 !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <canvas id="tech-canvas"></canvas>
+
+    <!-- NAVBAR COMPONENT -->
+    <header id="navbar" class="navbar fixed top-0 left-0 w-full z-50 transition-all duration-300 py-6 bg-transparent">
+        <div class="w-full pl-0 pr-2 md:px-6 flex justify-between items-center relative z-50">
+
+            <!-- 1. LOGO -->
+            <a href="index.html" class="logo flex items-center gap-2 z-50 relative ml-0 lg:ml-0">
+                <img src="images/logo.png" alt="Cognifox Logo" class="h-24 w-auto">
+            </a>
+
+            <!-- 2. DESKTOP NAV LINKS -->
+            <ul
+                class="nav-links hidden xl:flex items-center gap-12 list-none z-50 bg-white/[0.08] px-16 py-3 rounded-full border border-white/10 backdrop-blur-md">
+                <li><a href="index.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">home
+                        page</a></li>
+                <li class="dropdown-parent group relative">
+                    <a href="#"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide flex items-center gap-1 py-2 cursor-pointer">
+                        Services
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="opacity-70 group-hover:rotate-180 transition-transform duration-200">
+                            <path d="m6 9 6 6 6-6" />
+                        </svg>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="service-voice-ai.html">Voice AI Agents</a></li>
+                        <li><a href="chat-bot.html">Chat Bots</a></li>
+                        <li><a href="automation.html">Workflow Automation</a></li>
+                        <li><a href="web-development.html">Web Development</a></li>
+                    </ul>
+                </li>
+                <li><a href="About Us.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">About
+                        Us</a></li>
+                <li><a href="blog.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">Insights</a>
+                </li>
+                <li><a href="FAQ.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">FAQ</a>
+                </li>
+            </ul>
+
+            <!-- 3. RIGHT SIDE: Contact Button & Hamburger -->
+            <div class="flex items-center gap-4 z-50 nav-right-alignment">
+
+            <!-- Language Switcher -->
+            <div
+                class="flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-2 py-1 backdrop-blur-sm mr-2">
+                <a href="web-development.html"
+                    class="text-[10px] font-bold tracking-tighter text-white bg-white/10 rounded-full px-2 py-1">EN</a>
+                <a href="fr/web-development.html"
+                    class="text-[10px] font-medium tracking-tighter text-white/50 hover:text-white transition-colors px-2 py-1">FR</a>
+            </div>
+                <div class="nav-actions flex items-center">
+                    <a href="contact.html"
+                        class="bg-white text-black px-8 py-3 rounded-full text-base font-bold hover:bg-gray-200 transition-transform active:scale-95 shadow-lg">
+                        Contact Us
+                    </a>
+                </div>
+                <button id="mobile-menu-btn" class="hamburger-menu xl:hidden text-white focus:outline-none relative"
+                    aria-label="Toggle Menu">
+                    <svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                        <line x1="4" y1="18" x2="20" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- MOBILE MENU -->
+        <div id="mobile-menu" class="mobile-menu-overlay">
+            <button class="mobile-menu-close" aria-label="Close Menu">&times;</button>
+            <nav class="mobile-nav-links">
+                <a href="index.html" class="mobile-link">Home Page</a>
+                <a href="service-voice-ai.html" class="mobile-link">Voice AI Agents</a>
+                <a href="chat-bot.html" class="mobile-link">Chat Bots</a>
+                <a href="automation.html" class="mobile-link">Workflow Automation</a>
+                <a href="web-development.html" class="mobile-link">Web Development</a>
+                <a href="About Us.html" class="mobile-link">About Us</a>
+                <a href="blog.html" class="mobile-link">Insights</a>
+                <a href="FAQ.html" class="mobile-link">FAQ</a>
+                <a href="contact.html" class="mobile-link mobile-contact-btn">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+    <section class="hero" style="min-height: 100vh; padding-top: 220px;">
+        <video id="hero-video" autoplay muted loop playsinline class="hero-video-bg">
+            <source src="images/webdesign.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="hero-container animate-on-scroll reveal-up"
+            style="max-width: 1100px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; position: relative; z-index: 10;">
+
+            <div class="hero-content-side"
+                style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+
+                <h1 class="hr-title">
+                    High-Performance <br>
+                    Web Development <br>
+                    for Scalable Growth.
+                </h1>
+
+                <p class="hero-subtext"
+                    style="font-size: 1.25rem; color: #888; margin: 30px 0 50px; max-width: 700px; line-height: 1.6;">
+                    We craft high-performance websites designed to convert and scale. <br>
+                    Unlimited design, one simple plan. Elevate your brand effortlessly.
+                </p>
+
+                <div class="hero-actions" style="justify-content: center; gap: 20px;">
+                    <a href="contact.html" class="hr-cta-button">
+                        Start Your Growth
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATEMENT SECTION -->
+    <section class="statement-section animate-on-scroll">
+        <div class="statement-container">
+            <h2 class="statement-text">
+                <span class="reveal-line">We build websites that <span class="highlight">work overtime</span></span>
+                <span class="reveal-line">so you don't have to.</span>
+            </h2>
+        </div>
+    </section>
+
+    <style>
+        .statement-section {
+            padding: 180px 0 120px;
+            background: #000;
+        }
+
+        .statement-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 60px;
+        }
+
+        .statement-text {
+            font-family: 'Encode Sans', sans-serif;
+            font-size: clamp(3rem, 6.5vw, 6.5rem);
+            font-weight: 500;
+            color: #fff;
+            line-height: 1.05;
+            letter-spacing: -0.04em;
+            text-align: left;
+            text-transform: none;
+            max-width: 1100px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .reveal-line {
+            display: block;
+            opacity: 0;
+            filter: blur(15px);
+            transform: translateY(40px) skewY(2deg);
+            transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: transform, opacity, filter;
+        }
+
+        .statement-section.is-visible .reveal-line {
+            opacity: 1;
+            filter: blur(0);
+            transform: translateY(0) skewY(0deg);
+        }
+
+        .reveal-line:nth-child(2) {
+            transition-delay: 0.25s;
+            color: #a1a1a6;
+            margin-top: 15px;
+            font-weight: 400;
+        }
+
+        .statement-text .highlight {
+            color: #fff;
+            font-weight: 700;
+        }
+
+        @media (max-width: 768px) {
+            .statement-container {
+                padding: 0 30px;
+            }
+
+            .statement-section {
+                padding: 100px 0 60px;
+            }
+
+            .statement-text {
+                font-size: 2.8rem;
+                line-height: 1.1;
+                max-width: 100%;
+            }
+
+            .reveal-line:nth-child(2) {
+                margin-top: 10px;
+            }
+        }
+    </style>
+
+    <!-- WEB DESIGN SHOWCASE SECTION -->
+    <section class="web3-showcase-section">
+        <div class="web3-container special-showcase">
+            <!-- TEXT ON LEFT -->
+            <div class="web3-content animate-on-scroll reveal-up">
+                <h2>High-Impact Digital Design</h2>
+                <p class="description">In a digital-first world, your website is more than just a storefront—it's your
+                    most powerful sales asset. We engineer data-driven interfaces that blend human psychology with
+                    high-performance aesthetics to command attention and build trust.</p>
+
+                <ul class="web3-feats">
+                    <li class="web3-feat-item">
+                        <div class="web3-feat-icon">
+                            <i data-lucide="check-circle-2"></i>
+                        </div>
+                        <div class="web3-feat-text">
+                            <h4>Conversion-Focused UX</h4>
+                            <p>We map seamless user journeys that eliminate friction and drive measurable engagement.
+                            </p>
+                        </div>
+                    </li>
+                    <li class="web3-feat-item">
+                        <div class="web3-feat-icon">
+                            <i data-lucide="check-circle-2"></i>
+                        </div>
+                        <div class="web3-feat-text">
+                            <h4>Scalable Design Systems</h4>
+                            <p>Modular components built for absolute brand consistency and effortless growth.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <!-- PICTURE ON RIGHT -->
+            <div class="web3-visual animate-on-scroll reveal-right">
+                <div class="web3-image-wrapper">
+                    <img src="images/WEB3.png" alt="Web Design Visual">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WEBFLOW DEVELOPMENT SHOWCASE SECTION (Reversed) -->
+    <section class="web3-showcase-section">
+        <div class="web3-container reverse">
+            <div class="web3-content animate-on-scroll reveal-up">
+                <h2>Webflow Development</h2>
+                <p class="description">We engineer high-performance Webflow websites that bridge the gap between
+                    stunning design and technical excellence. Our process focuses on clean architecture, lightning-fast
+                    load times, and a structure built to scale.</p>
+
+                <ul class="web3-feats">
+                    <li class="web3-feat-item">
+                        <div class="web3-feat-icon">
+                            <i data-lucide="check-circle-2"></i>
+                        </div>
+                        <div class="web3-feat-text">
+                            <h4>Desktop-to-Mobile Perfection</h4>
+                            <p>We meticulously optimize every component to ensure your website transitions seamlessly
+                                between devices, maintaining a premium look and feel on both desktop and mobile.</p>
+                        </div>
+                    </li>
+                    <li class="web3-feat-item">
+                        <div class="web3-feat-icon">
+                            <i data-lucide="check-circle-2"></i>
+                        </div>
+                        <div class="web3-feat-text">
+                            <h4>Strategic Front-End Development</h4>
+                            <p>Applying the latest CSS frameworks and best practices to build robust, modern interfaces
+                                that are as powerful under the hood as they are beautiful on the surface.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <!-- PICTURE ON LEFT (via reverse row) -->
+            <div class="web3-visual animate-on-scroll reveal-left">
+                <div class="mock-stack-wrapper">
+                    <img src="images/SproutLearn (4).jpg" alt="SproutLearn Desktop" class="stack-main">
+                    <img src="images/SproutLearn (1).jpg" alt="SproutLearn Mobile" class="stack-sub">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXTRA SERVICES section -->
+    <section class="extra-services-section">
+        <div class="extra-services-container">
+            <div class="extra-services-header animate-on-scroll reveal-up">
+                <h2>Our Extended Capabilities</h2>
+                <p>Beyond engineering, we provide the technical foundations required to dominate your digital market.
+                </p>
+            </div>
+
+            <div class="extra-services-grid">
+                <!-- Card 1: SEO -->
+                <div class="extra-service-card animate-on-scroll reveal-up">
+                    <div class="extra-card-icon">
+                        <i data-lucide="search"></i>
+                    </div>
+                    <h3>SEO Engineering</h3>
+                    <p>We don't just add keywords; we build technical SEO into the site's architecture for long-term
+                        search dominance.</p>
+                </div>
+
+                <!-- Card 2: Redesign -->
+                <div class="extra-service-card animate-on-scroll reveal-up">
+                    <div class="extra-card-icon">
+                        <i data-lucide="refresh-cw"></i>
+                    </div>
+                    <h3>Website Redesign</h3>
+                    <p>Transforming outdated platforms into modern, high-performance assets that reflect your current
+                        brand evolution.</p>
+                </div>
+
+                <!-- Card 3: Performance -->
+                <div class="extra-service-card animate-on-scroll reveal-up">
+                    <div class="extra-card-icon">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <h3>Speed Optimization</h3>
+                    <p>Precision tuning of core vitals to ensure lightning-fast load times and zero user drop-offs.</p>
+                </div>
+
+                <!-- Card 4: Integration -->
+                <div class="extra-service-card animate-on-scroll reveal-up">
+                    <div class="extra-card-icon">
+                        <i data-lucide="layers"></i>
+                    </div>
+                    <h3>Technical Integration</h3>
+                    <p>Connecting your frontend to CRMs, APIs, and bespoke backend systems for a seamless operational
+                        flow.</p>
+                </div>
+
+                <!-- Card 5: Analytics -->
+                <div class="extra-service-card animate-on-scroll reveal-up">
+                    <div class="extra-card-icon">
+                        <i data-lucide="bar-chart-3"></i>
+                    </div>
+                    <h3>Data Attribution</h3>
+                    <p>Advanced tracking setups that provide crystal-clear visibility into user behavior and conversion
+                        ROI.</p>
+                </div>
+
+                <!-- Card 6: GEO -->
+                <div class="extra-service-card animate-on-scroll reveal-up">
+                    <div class="extra-card-icon">
+                        <i data-lucide="brain-circuit"></i>
+                    </div>
+                    <h3>GEO & AI Visibility</h3>
+                    <p>Optimizing your digital footprint for LLMs and Generative Engines like SearchGPT so your brand is
+                        the first AI-recommended choice.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .extra-services-section {
+            padding: 140px 0;
+            background: #000;
+        }
+
+        .extra-services-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 60px;
+        }
+
+        .extra-services-header {
+            margin-bottom: 80px;
+            max-width: 800px;
+        }
+
+        .extra-services-header h2 {
+            font-family: 'Encode Sans', sans-serif;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: -0.04em;
+            margin-bottom: 24px;
+        }
+
+        .extra-services-header p {
+            font-size: 1.25rem;
+            color: #a1a1a6;
+            line-height: 1.6;
+        }
+
+        .extra-services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .extra-service-card {
+            background: #0a0a0b;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 50px 40px;
+            border-radius: 20px;
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            cursor: default;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .extra-service-card:hover {
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-12px) scale(1.02);
+            background: #0f0f12;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(255, 255, 255, 0.03);
+        }
+
+        /* Hover Glow Effect */
+        .extra-service-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at var(--x, 50%) var(--y, 50%), rgba(255, 255, 255, 0.02) 0%, transparent 50%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+
+        .extra-service-card:hover::after {
+            opacity: 1;
+        }
+
+        /* Staggered Reveal Animation */
+        .extra-services-grid .extra-service-card {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .extra-services-section.is-visible .extra-service-card {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .extra-services-grid .extra-service-card:nth-child(1) {
+            transition-delay: 0.1s;
+        }
+
+        .extra-services-grid .extra-service-card:nth-child(2) {
+            transition-delay: 0.2s;
+        }
+
+        .extra-services-grid .extra-service-card:nth-child(3) {
+            transition-delay: 0.3s;
+        }
+
+        .extra-services-grid .extra-service-card:nth-child(4) {
+            transition-delay: 0.4s;
+        }
+
+        .extra-services-grid .extra-service-card:nth-child(5) {
+            transition-delay: 0.5s;
+        }
+
+        .extra-services-grid .extra-service-card:nth-child(6) {
+            transition-delay: 0.6s;
+        }
+
+        .extra-card-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+            color: #fff;
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+        .extra-service-card:hover .extra-card-icon {
+            transform: scale(1.1) rotate(5deg);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .extra-service-card h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 20px;
+            letter-spacing: -0.02em;
+        }
+
+        .extra-service-card p {
+            font-size: 1.05rem;
+            color: #71717a;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 1024px) {
+            .extra-services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .extra-services-container {
+                padding: 0 30px;
+            }
+
+            .extra-services-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .extra-services-section {
+                padding: 80px 0;
+            }
+
+            .extra-services-header h2 {
+                font-size: 2.2rem;
+            }
+
+            .extra-service-card {
+                padding: 35px 25px;
+            }
+
+            .extra-service-card h3 {
+                font-size: 1.4rem;
+                margin-bottom: 12px;
+            }
+        }
+    </style>
+
+    <!-- AI FIRST BANNER SECTION -->
+    <section class="ai-banner-section animate-on-scroll reveal-up">
+        <div class="ai-banner-container">
+            <div class="ai-banner-card">
+                <div class="ai-banner-content">
+                    <span class="ai-label">AI First</span>
+                    <h2>The Future of the Web <br>is Intelligent</h2>
+                    <a href="contact.html" class="ai-explore-link">
+                        Contact Us
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+                <!-- Sculpted Shape Image -->
+                <div class="ai-banner-graphic">
+                    <img src="images/shape.png" alt="AI Shape" class="ai-shape-img">
+                    <div class="shape-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .ai-banner-section {
+            padding: 80px 0;
+            background: #000;
+        }
+
+        .ai-banner-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 60px;
+        }
+
+        .ai-banner-card {
+            background: #0a0a0b;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 24px;
+            padding: 60px 80px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            min-height: 420px;
+        }
+
+        .ai-banner-content {
+            position: relative;
+            z-index: 5;
+            max-width: 700px;
+        }
+
+        .ai-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'Encode Sans', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #fff;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 8px 16px;
+            border-radius: 100px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            margin-bottom: 32px;
+        }
+
+        .ai-label::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background: #fff;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+
+        .ai-banner-content h2 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 700;
+            color: #fff;
+            line-height: 1.1;
+            margin-bottom: 60px;
+            letter-spacing: -0.04em;
+        }
+
+        .ai-explore-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            white-space: nowrap;
+        }
+
+        .ai-explore-link:hover {
+            color: #ccc;
+            border-bottom-color: #fff;
+        }
+
+        .ai-explore-link svg {
+            transition: transform 0.3s ease;
+        }
+
+        .ai-explore-link:hover svg {
+            transform: translateX(5px);
+        }
+
+        .ai-banner-graphic {
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 680px;
+            height: auto;
+            pointer-events: none;
+        }
+
+        .ai-shape-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            animation: shape-float-img 8s ease-in-out infinite alternate;
+        }
+
+        .shape-glow {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.02) 0%, transparent 70%);
+            filter: blur(60px);
+            z-index: -1;
+        }
+
+        @keyframes shape-float-img {
+            from {
+                transform: translateY(-15px) rotate(-2deg);
+            }
+
+            to {
+                transform: translateY(15px) rotate(2deg);
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .ai-banner-card {
+                flex-direction: row !important;
+                text-align: left !important;
+                padding: 40px 50px;
+                /* Reduced from 50px/60px */
+                justify-content: space-between;
+                align-items: center;
+                gap: 40px;
+                min-height: auto !important;
+            }
+
+            .ai-banner-content {
+                max-width: 55%;
+                margin: 0;
+            }
+
+            .ai-banner-content h2 {
+                font-size: 2rem;
+                /* Scaled down slightly more */
+                margin-bottom: 20px;
+                /* Reduced from 30px */
+            }
+
+            .ai-banner-graphic {
+                position: relative !important;
+                right: auto !important;
+                top: auto !important;
+                transform: none !important;
+                width: 240px !important;
+                /* Reduced from 320px to save height */
+                height: 240px !important;
+                margin: 0 !important;
+                flex-shrink: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .ai-banner-container {
+                padding: 0 20px;
+            }
+
+            .ai-banner-card {
+                padding: 60px 24px;
+                border-radius: 32px;
+                flex-direction: column !important;
+                align-items: center !important;
+                text-align: center !important;
+                gap: 30px;
+                background: linear-gradient(145deg, #0a0a0b 0%, #050505 100%);
+                border-color: rgba(255, 255, 255, 0.08);
+                box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+                min-height: auto !important;
+            }
+
+            .ai-label {
+                margin-bottom: 24px !important;
+                padding: 6px 14px;
+                font-size: 0.75rem;
+                background: rgba(255, 255, 255, 0.03);
+                border-color: rgba(255, 255, 255, 0.1);
+            }
+
+            .ai-banner-content {
+                max-width: 100% !important;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .ai-banner-content h2 {
+                font-size: 2.3rem;
+                margin-bottom: 30px !important;
+                background: linear-gradient(to bottom, #fff 40%, #888 100%);
+                -webkit-background-clip: text;
+                background-clip: text;
+                -webkit-text-fill-color: transparent;
+                line-height: 1.15;
+            }
+
+            .ai-banner-graphic {
+                position: relative !important;
+                width: 100% !important;
+                max-width: 260px !important;
+                height: auto !important;
+                margin: 20px 0 -40px !important;
+                transform: none !important;
+                top: 0 !important;
+                right: 0 !important;
+                order: 2;
+                display: flex;
+                justify-content: center;
+            }
+
+            .shape-glow {
+                background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, transparent 70%);
+                filter: blur(40px);
+                opacity: 1;
+            }
+
+            .ai-shape-img {
+                width: 100%;
+                height: auto;
+                filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.8));
+            }
+
+            .ai-banner-section {
+                padding: 60px 0;
+            }
+
+            .ai-explore-link {
+                border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+                font-size: 1rem;
+            }
+        }
+    </style>
+
+    <!-- SERVICES LIST SECTION -->
+    <section class="services-list-section">
+        <style>
+            .services-list-section {
+                background: #050505;
+                padding: 100px 0;
+            }
+
+            .services-list-inner {
+                max-width: 1400px;
+                margin: 0 auto;
+                padding: 0 60px;
+            }
+
+            .services-list-header {
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+                margin-bottom: 70px;
+            }
+
+            .services-list-header h2 {
+                font-family: 'Encode Sans', sans-serif;
+                font-size: clamp(2.5rem, 5vw, 4rem);
+                color: #fff;
+                font-weight: 700;
+                letter-spacing: -0.03em;
+                margin-bottom: 16px;
+            }
+
+            .services-list-header p {
+                color: #888;
+                font-size: 1rem;
+                line-height: 1.7;
+                max-width: 480px;
+            }
+
+            .services-learn-more {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                color: #fff;
+                text-decoration: none;
+                font-size: 0.95rem;
+                font-weight: 500;
+                flex-shrink: 0;
+                margin-top: 8px;
+            }
+
+            .services-learn-more .circle-btn {
+                width: 38px;
+                height: 38px;
+                border-radius: 50%;
+                border: 1px solid rgba(255, 255, 255, 0.2);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transition: background 0.3s ease;
+            }
+
+            .services-learn-more:hover .circle-btn {
+                background: rgba(255, 255, 255, 0.1);
+            }
+
+            .service-row {
+                display: grid;
+                grid-template-columns: 320px 1fr;
+                align-items: center;
+                gap: 40px;
+                padding: 60px 20px;
+                border-top: 1px solid rgba(255, 255, 255, 0.07);
+                transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+                cursor: pointer;
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+
+            .services-list-section.is-visible .service-row {
+                opacity: 1;
+                transform: translateX(0);
+            }
+
+            .service-row:nth-child(1) {
+                transition-delay: 0.1s;
+            }
+
+            .service-row:nth-child(2) {
+                transition-delay: 0.2s;
+            }
+
+            .service-row:nth-child(3) {
+                transition-delay: 0.3s;
+            }
+
+            .service-row:nth-child(4) {
+                transition-delay: 0.4s;
+            }
+
+            .service-row:nth-child(5) {
+                transition-delay: 0.5s;
+            }
+
+            .service-row:last-child {
+                border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+            }
+
+            .service-row:hover {
+                padding-left: 40px;
+                background: rgba(255, 255, 255, 0.015);
+            }
+
+            .service-number {
+                font-size: 0.72rem;
+                color: #444;
+                letter-spacing: 0.08em;
+                margin-bottom: 8px;
+                transition: color 0.3s ease;
+            }
+
+            .service-row:hover .service-number {
+                color: #888;
+            }
+
+            .service-name {
+                font-family: 'Encode Sans', sans-serif;
+                font-size: clamp(1.8rem, 3vw, 2.8rem);
+                color: #fff;
+                font-weight: 700;
+                letter-spacing: -0.03em;
+                line-height: 1;
+            }
+
+            .service-desc {
+                color: #555;
+                font-size: 1.1rem;
+                line-height: 1.55;
+                max-width: none;
+                transition: all 0.4s ease;
+            }
+
+            .service-row:hover .service-desc {
+                color: #fff;
+            }
+
+            .service-desc a {
+                color: #ccff00;
+                text-decoration: none;
+            }
+
+            .service-tags {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+                justify-content: flex-end;
+                max-width: 280px;
+            }
+
+            .service-tag {
+                padding: 6px 14px;
+                border: 1px solid rgba(255, 255, 255, 0.12);
+                border-radius: 100px;
+                font-size: 0.78rem;
+                color: #888;
+                white-space: nowrap;
+                transition: all 0.3s ease;
+            }
+
+            .service-row:hover .service-tag {
+                border-color: rgba(255, 255, 255, 0.25);
+                color: #ccc;
+            }
+
+            .service-arrow {
+                width: 36px;
+                height: 36px;
+                border-radius: 50%;
+                border: 1px solid rgba(255, 255, 255, 0.12);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #555;
+                flex-shrink: 0;
+                transition: all 0.3s ease;
+            }
+
+            .service-row:hover .service-arrow {
+                border-color: rgba(255, 255, 255, 0.35);
+                color: #fff;
+                transform: rotate(45deg);
+            }
+
+            @media (max-width: 1100px) {
+                .services-list-inner {
+                    padding: 0 40px;
+                }
+
+                .service-row {
+                    grid-template-columns: 160px 1fr;
+                    grid-template-rows: auto auto;
+                    gap: 20px;
+                }
+
+                .service-tags {
+                    justify-content: flex-start;
+                    max-width: none;
+                }
+
+                .service-arrow {
+                    display: none;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .services-list-inner {
+                    padding: 0 24px;
+                }
+
+                .service-row {
+                    grid-template-columns: 1fr;
+                    gap: 14px;
+                }
+
+                .services-list-header {
+                    flex-direction: column;
+                    gap: 24px;
+                }
+            }
+        </style>
+
+        <div class="services-list-inner">
+            <div class="services-list-header">
+                <div>
+                    <h2>Our Process</h2>
+                    <p>Methodical execution, measurable results.<br>We bridge the gap from strategy to scale through
+                        a<br><span style="color:#ddd">meticulous five-phase engineering cycle.</span></p>
+                </div>
+                <a href="contact.html" class="services-learn-more">
+                    Learn more
+                    <div class="circle-btn">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </div>
+                </a>
+            </div>
+
+            <div class="service-row animate-on-scroll reveal-up">
+                <div>
+                    <div class="service-number">01</div>
+                    <div class="service-name">Discovery</div>
+                </div>
+                <p class="service-desc">We dissect your business goals and user psychology to map out a technical
+                    blueprint that guarantees market fit and high conversion potential.</p>
+            </div>
+
+            <div class="service-row animate-on-scroll reveal-up">
+                <div>
+                    <div class="service-number">02</div>
+                    <div class="service-name">Design</div>
+                </div>
+                <p class="service-desc">Crafting distinct, high-performance interfaces that bridge the gap between brand
+                    emotion and functional utility to drive lasting trust.</p>
+            </div>
+
+            <div class="service-row animate-on-scroll reveal-up">
+                <div>
+                    <div class="service-number">03</div>
+                    <div class="service-name">Develop</div>
+                </div>
+                <p class="service-desc">Clean-code implementation of your design ecosystem, ensuring every component is
+                    fast, responsive, and built for conversion.</p>
+            </div>
+
+            <div class="service-row animate-on-scroll reveal-up">
+                <div>
+                    <div class="service-number">04</div>
+                    <div class="service-name">Optimise</div>
+                </div>
+                <p class="service-desc">Data-driven tuning of your digital engine—optimizing core vitals and search
+                    visibility for a maximum competitive edge.</p>
+            </div>
+
+            <div class="service-row animate-on-scroll reveal-up">
+                <div>
+                    <div class="service-number">05</div>
+                    <div class="service-name">Scale</div>
+                </div>
+                <p class="service-desc">Transforming your website into a scalable asset by integrating powerful
+                    workflows and resilient AI-driven growth strategies.</p>
+            </div><!-- end service-row -->
+
+        </div><!-- end services-list-inner -->
+
+    </section>
+    <section class="bento-section animate-on-scroll">
+        <div class="bento-header">
+            <h2>Why the Most Ambitious <br> Brands Build with Cognifox</h2>
+            <p>We don't just build websites; we engineer digital ecosystems. From high-converting platforms to invisible
+                automation, we transform your manual operations into a scalable growth engine.</p>
+        </div>
+
+        <div class="bento-grid">
+            <!-- 1. ROI -->
+            <div class="bento-card card-roi animate-on-scroll">
+                <h3>From Chaos to Clarity in Weeks</h3>
+                <p>We deploy custom digital infrastructures websites, automations, and CRMs that start generating
+                    measurable ROI immediately.</p>
+                <div class="roi-chart">
+                    <!-- Background Grid -->
+                    <div class="chart-grid">
+                        <div class="grid-line"></div>
+                        <div class="grid-line"></div>
+                        <div class="grid-line"></div>
+                        <div class="grid-line"></div>
+                    </div>
+
+                    <!-- Y Axis -->
+                    <div class="chart-y-axis">
+                        <span>20k</span>
+                        <span>15k</span>
+                        <span>10k</span>
+                    </div>
+
+                    <!-- Floating Badge -->
+                    <div class="revenue-badge">
+                        <span class="badge-value">+35%</span>
+                        <span class="badge-label">Monthly revenue</span>
+                    </div>
+
+                    <!-- SVG Curve -->
+                    <svg class="revenue-svg" viewBox="0 0 200 130" preserveAspectRatio="none">
+                        <!-- Smooth Exponential Curve -->
+                        <path class="revenue-path" d="M0,120 C60,118 120,90 200,20" />
+                    </svg>
+
+                    <!-- HTML End Point (Never distorts) -->
+                    <div class="revenue-end-dot-html"></div>
+
+                    <!-- X Axis -->
+                    <div class="chart-x-axis">
+                        <span>Aug</span>
+                        <span>Sept</span>
+                        <span>Oct</span>
+                        <span>Nov</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Security -->
+            <div class="bento-card card-security animate-on-scroll">
+                <h3>Uncompromised Privacy</h3>
+                <p>Your data belongs to you. We implement strict access controls and secure data handling protocols,
+                    guaranteeing that your sensitive business intelligence is never exposed or shared.</p>
+                <img src="images/security.jpg" alt="Certified Security & Compliance" class="security-img">
+            </div>
+
+            <!-- 3. Reliability -->
+            <div class="bento-card card-reliability animate-on-scroll">
+                <h3>Unmatched Operational Efficiency</h3>
+                <p>Our smart workflows run 24/7, eliminating human error and friction.
+                    We build systems that handle the heavy lifting so your team can focus on closing deals.</p>
+                <div class="reliability-metrics">
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="115" data-suffix="%" data-prefix="">0</span>
+                        <span class="metric-label">Efficiency Boost</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="24" data-start="0" data-suffix="/7"
+                            data-prefix="">24/7</span>
+                        <span class="metric-label">System Uptime</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="35" data-suffix="%" data-prefix="+">0</span>
+                        <span class="metric-label">Conversion Rate</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Designed for CX -->
+            <div class="bento-card card-cx animate-on-scroll">
+                <h3>Total Control & Visibility</h3>
+                <p>Our custom dashboards give you real-time analytics and direct control over every automated process
+                    and agent.</p>
+                <div class="toggle-list">
+                    <div class="toggle-item"><span>Real-Time Analytics</span>
+                        <div class="toggle-switch"></div>
+                    </div>
+                    <div class="toggle-item"><span>Workflow Automation</span>
+                        <div class="toggle-switch"></div>
+                    </div>
+                    <div class="toggle-item"><span>Lead Scoring</span>
+                        <div class="toggle-switch"></div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+        <!-- Embedded CTA -->
+        <div class="bento-cta-wrapper">
+            <h2 class="bento-cta-text">Don't Just Compete<br>Dominate with Digital<br>Precision.</h2>
+            <a href="contact.html" class="bento-cta-btn">
+                Contact Us
+                <span class="cta-icon-circle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </span>
+            </a>
+        </div>
+    </section>
+    <section class="contact-split-section" id="contact">
+
+        <div class="contact-glow-bg"></div>
+
+        <div class="contact-content-wrapper">
+
+            <div class="contact-left animate-on-scroll">
+
+                <div class="contact-badge-pill">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                        <line x1="12" y1="17" x2="12.01" y2="17" />
+                    </svg>
+                    <span>Contact</span>
+                </div>
+
+                <h2 class="split-title">Get in touch</h2>
+                <p class="split-desc">
+                    Have questions or ready to transform your business with AI automation?
+                </p>
+
+                <div class="contact-cards-stack">
+
+                    <a href="mailto:hello@cognifoxai.com" class="info-card-row">
+                        <div class="icon-circle">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect width="20" height="16" x="2" y="4" rx="2" />
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="label">Email us</span>
+                            <span class="value">hello@cognifoxai.com</span>
+                        </div>
+                        <div class="arrow-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
+                        </div>
+                    </a>
+
+                    <a href="tel:+15551234567" class="info-card-row">
+                        <div class="icon-circle">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="label">Call us</span>
+                            <span class="value">+212 764821764</span>
+                        </div>
+                        <div class="arrow-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
+                        </div>
+                    </a>
+
+                    <div class="info-card-row">
+                        <div class="icon-circle">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="label">Our location</span>
+                            <span class="value">Morocco</span>
+                        </div>
+                        <div class="arrow-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="contact-right animate-on-scroll delay-200">
+                <form class="glass-modern-form" id="contact-form">
+
+                    <div class="form-group">
+                        <input type="text" name="name" class="dark-input" placeholder="Full Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" name="email" class="dark-input" placeholder="Email Address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" name="budget" class="dark-input" placeholder="Estimated Budget" required>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea name="message" class="dark-input" rows="18"
+                            placeholder="Tell us about your project..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit-white">Submit Request</button>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+    <footer-component></footer-component>
+
+    <!-- SCRIPTS -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script>
+        fetch('footer-component.html')
+            .then(res => res.text())
+            .then(html => {
+                document.querySelector('footer-component').insertAdjacentHTML('afterend', html);
+                document.querySelector('footer-component').remove();
+            });
+    </script>
+    <script>
+        // Hero video control
+        window.addEventListener('load', function () {
+            const video = document.getElementById('hero-video');
+
+            if (video) {
+                video.playbackRate = 1;
+
+                // Force autoplay for mobile browsers
+                const playVideo = () => {
+                    video.play().catch(err => {
+                        console.log("Autoplay blocked, waiting for interaction");
+                    });
+                };
+
+                playVideo();
+
+                // If autoplay is blocked, try to play on any user interaction
+                const handleFirstInteraction = () => {
+                    playVideo();
+                    document.removeEventListener('touchstart', handleFirstInteraction);
+                    document.removeEventListener('click', handleFirstInteraction);
+                    document.removeEventListener('scroll', handleFirstInteraction);
+                };
+
+                document.addEventListener('touchstart', handleFirstInteraction);
+                document.addEventListener('click', handleFirstInteraction);
+                document.addEventListener('scroll', handleFirstInteraction);
+            }
+
+            // Initialize Lucide icons
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+
+</html>

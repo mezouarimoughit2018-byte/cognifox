@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /navbar-component.html
+Disallow: /footer-component.html
+
+# Sitemap location
+Sitemap: https://cognifoxai.com/sitemap.xml

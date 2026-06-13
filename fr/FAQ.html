@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="fr-MA">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Vous avez des questions sur les agents IA, la sécurité ou le ROI ? Explorez nos questions fréquemment posées ou contactez notre équipe pour plus d'informations.">
+    <meta name="keywords" content="Cognifox FAQ, Questions IA, Sécurité de l'IA Entreprise, ROI IA">
+    <meta name="author" content="Cognifox">
+
+    <meta property="og:title" content="FAQ | Cognifox IA | Vos Questions, Nos Réponses">
+    <meta property="og:description"
+        content="Trouvez des réponses sur l'implémentation de l'IA, la sécurité et la manière dont nous offrons un ROI.">
+    <meta property="og:image" content="https://cognifoxai.com/images/logoweb.png">
+    <meta property="og:url" content="https://cognifoxai.com/fr/FAQ.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="../images/logoweb.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../images/logoweb.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../images/logoweb.png">
+    <link rel="shortcut icon" href="../images/logoweb.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Cognifox",
+      "url": "https://cognifoxai.com/fr",
+      "logo": "https://cognifoxai.com/images/logoweb.png",
+      "description": "Cognifox est une agence globale de transformation digitale et d'automatisation IA, spécialisée dans les agents vocaux IA, le SEO, le développement web et les systèmes d'automatisation évolutifs.",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Worldwide"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/cognifox",
+        "https://twitter.com/cognifox"
+      ]
+    }
+    </script>
+    <title>FAQ | Cognifox IA</title>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../style.css?v=6">
+    <link rel="preload" href="../images/logo.png" as="image">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .faq-modern-header {
+            padding: 120px 5% 60px;
+            text-align: center;
+        }
+    </style>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DRGJGGBXQX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-DRGJGGBXQX');
+    </script>
+    <link rel="alternate" hreflang="x-default" href="https://cognifoxai.com/">
+    <link rel="alternate" hreflang="en" href="https://cognifoxai.com/">
+    <link rel="alternate" hreflang="fr-MA" href="https://cognifoxai.com/fr/">
+</head>
+
+<body>
+    <!-- NAVBAR COMPONENT -->
+    <header id="navbar" class="navbar fixed top-0 left-0 w-full z-50 transition-all duration-300 py-6 bg-transparent">
+        <div class="w-full pl-0 pr-2 md:px-6 flex justify-between items-center relative z-50">
+
+            <!-- 1. LOGO (Left) -->
+            <a href="index.html" class="logo flex items-center gap-2 z-50 relative -ml-4 md:ml-0">
+                <img src="../images/logo.png" alt="Logo Cognifox" class="h-24 w-auto">
+            </a>
+
+            <!-- 2. DESKTOP NAV LINKS (Middle, > 1280px) -->
+            <ul
+                class="nav-links hidden xl:flex items-center gap-12 list-none z-50 bg-white/[0.08] px-16 py-3 rounded-full border border-white/10 backdrop-blur-md">
+                <li>
+                    <a href="index.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">Accueil</a>
+                </li>
+                <li class="dropdown-parent group relative">
+                    <a href="#"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide flex items-center gap-1 py-2 cursor-pointer">
+                        Services
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="opacity-70 group-hover:rotate-180 transition-transform duration-200">
+                            <path d="m6 9 6 6 6-6" />
+                        </svg>
+                    </a>
+                    <!-- Dropdown Menu -->
+                    <ul class="dropdown-menu">
+                        <li><a href="service-voice-ai.html">Agents Vocaux IA</a></li>
+                        <li><a href="chat-bot.html">Chatbots</a></li>
+                        <li><a href="automation.html">Automatisation</a></li>
+                        <li><a href="web-development.html">Développement Web</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="About Us.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">À
+                        Propos</a>
+                </li>
+                <li>
+                    <a href="blog.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">Actualités</a>
+                </li>
+                <li>
+                    <a href="FAQ.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">FAQ</a>
+                </li>
+            </ul>
+
+            <!-- 3. RIGHT SIDE: Contact Button & Hamburger -->
+            <div class="flex items-center gap-4 z-50 nav-right-alignment">
+
+                <!-- Language Switcher -->
+                <div
+                    class="flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-2 py-1 backdrop-blur-sm mr-2">
+                    <a href="../FAQ.html"
+                        class="text-[10px] font-medium tracking-tighter text-white/50 hover:text-white transition-colors px-2 py-1">EN</a>
+                    <a href="FAQ.html"
+                        class="text-[10px] font-bold tracking-tighter text-white bg-white/10 rounded-full px-2 py-1">FR</a>
+                </div>
+
+                <!-- Contact Us Button (Always Visible) -->
+                <div class="nav-actions flex items-center">
+                    <a href="contact.html"
+                        class="bg-white text-black px-8 py-3 rounded-full text-base font-bold hover:bg-gray-200 transition-transform active:scale-95 shadow-lg">
+                        Contactez-nous
+                    </a>
+                </div>
+
+                <!-- Hamburger Button (Visible < 1536px) -->
+                <button id="mobile-menu-btn" class="hamburger-menu xl:hidden text-white focus:outline-none relative"
+                    aria-label="Toggle Menu">
+                    <svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                        <line x1="4" y1="18" x2="20" y2="18"></line>
+                    </svg>
+                    <svg id="icon-close" class="hidden" xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M18 6 6 18"></path>
+                        <path d="m6 6 12 12"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- 5. MOBILE FULLSCREEN MENU OVERLAY (PREMIUM) -->
+        <div id="mobile-menu" class="mobile-menu-overlay">
+            <button class="mobile-menu-close" aria-label="Close Menu">&times;</button>
+            <nav class="mobile-nav-links">
+                <a href="index.html" class="mobile-link">Accueil</a>
+                <a href="service-voice-ai.html" class="mobile-link">Agents Vocaux IA</a>
+                <a href="chat-bot.html" class="mobile-link">Chatbots</a>
+                <a href="automation.html" class="mobile-link">Automatisation</a>
+                <a href="web-development.html" class="mobile-link">Développement Web</a>
+                <a href="About Us.html" class="mobile-link">À Propos</a>
+                <a href="blog.html" class="mobile-link">Actualités</a>
+                <a href="FAQ.html" class="mobile-link">FAQ</a>
+                <a href="contact.html" class="mobile-link mobile-contact-btn">Contactez-nous</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="faq-section">
+
+        <div class="faq-header">
+            <h1>Questions <span class="highlight-text">Fréquentes</span></h1>
+            <p>Si vous ne trouvez pas de réponse ici, contactez directement notre équipe de support.</p>
+        </div>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Comment Cognifox résout-il les problèmes spécifiques de mon entreprise ?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Nous commençons par une <strong>Phase de Découverte Approfondie</strong> pour cartographier vos
+                        flux de travail actuels. Nos agents IA ne sont pas génériques ; ils sont conçus sur mesure pour
+                        automatiser les tâches à forte friction, réduire la charge manuelle et générer une croissance
+                        mesurable des revenus en gérant une échelle que des équipes humaines ne pourraient pas assumer.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Les données de mon entreprise sont-elles sécurisées ?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Absolument. Nous sommes conformes au RGPD à 100% et utilisons un chiffrement de bout en bout pour
+                        tout le traitement des données. Vos données propriétaires sont cloisonnées et ne sont jamais
+                        utilisées pour former des modèles externes.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Puis-je l'intégrer avec mon CRM ?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Oui. Cognifox s'intègre nativement à HubSpot, Salesforce, Zoho, et plus de 50 autres plateformes
+                        via API. Nous pouvons envoyer des leads, planifier des rendez-vous et mettre à jour des
+                        enregistrements de manière automatique.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Que se passe-t-il si l'IA ne connaît pas la réponse ?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Nous mettons en place une "Escalade Intelligente". Si une requête tombe en dehors du seuil de
+                        confiance de l'IA, elle transmet la conversation en douceur à un agent de support humain via
+                        email ou notification Slack.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Offrez-vous une garantie de remboursement ?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Nous travaillons à la performance pour une sélection de clients. Planifiez un appel de découverte
+                        pour voir si votre entreprise se qualifie pour notre programme pilote sans risque.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Quel type de ROI puis-je espérer ?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>La plupart de nos clients observent un <strong>ROI de 3x à 5x</strong> dans les 6 premiers mois.
+                        En réduisant les coûts d'acquisition de clients et en automatisant 80 % du support de routine,
+                        nous libérons votre budget pour une croissance stratégique de haut niveau.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Ai-je besoin d'une formation technique pour utiliser Cognifox ?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Non. Nous fournissons un <strong>service entièrement géré</strong>. Notre équipe s'occupe de la
+                        configuration, de l'intégration et de l'optimisation continue. Vous obtenez un tableau de bord
+                        épuré avec les indicateurs qui comptent le plus pour votre entreprise.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Votre IA peut-elle gérer un support multi-langues ?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Oui. Nos agents parlent couramment plus de <strong>95 langues</strong>, ce qui vous permet de
+                        vous développer à l'international du jour au lendemain sans avoir à embaucher des équipes
+                        locales dans chaque région.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Comment gérez-vous les processus complexes à plusieurs étapes ?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Grâce à <strong>l'Orchestration d'Agents</strong>. Nous construisons des chaînes d'agents IA
+                        capables de croiser des données, de déclencher des webhooks externes et d'exécuter des flux
+                        logiques complexes comme la qualification de leads et la génération de documents en quelques
+                        secondes.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Inclusion components for footer instead of empty footer -->
+    <footer id="global-footer"></footer>
+
+    <script src="../js/components.js" defer></script>
+
+    <script>
+        const faqItems = document.querySelectorAll('.faq-item');
+
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+
+            question.addEventListener('click', () => {
+                // Close all other items (Optional - remove this block if you want multiple open)
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+
+                // Toggle current item
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+<style>
+    /* =========================================
+   FAQ PAGE STYLES (SUBTLE ORANGE ACCENTS)
+   ========================================= */
+
+    .faq-section {
+        position: relative;
+        padding: 160px 5% 100px;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow: hidden;
+        background-color: #050505;
+        /* Back to clean dark black */
+    }
+
+    /* --- THE AMBIENT GLOW (TONED DOWN) --- */
+    .faq-section::before {
+        content: '';
+        position: absolute;
+        top: -200px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 1200px;
+        height: 900px;
+
+        /* Subtle Neutral Glow */
+        background: radial-gradient(ellipse at top center,
+                rgba(255, 255, 255, 0.08) 0%,
+                rgba(255, 255, 255, 0.02) 40%,
+                transparent 70%);
+
+        z-index: 0;
+        pointer-events: none;
+        filter: blur(80px);
+    }
+
+    /* --- CONTENT LAYERING --- */
+    .faq-header,
+    .faq-container {
+        position: relative;
+        z-index: 1;
+    }
+
+    /* --- HEADER STYLES (ONE LINE FIX) --- */
+    .faq-header {
+        text-align: center;
+        max-width: 1000px;
+        /* INCREASED width so text fits on one line */
+        width: 100%;
+        margin-bottom: 60px;
+    }
+
+    .faq-header h1 {
+        font-size: 3rem;
+        color: white;
+        margin-bottom: 15px;
+        white-space: nowrap;
+        /* Forces text to stay on one line */
+    }
+
+    /* The Orange Text Highlight */
+    .highlight-text {
+        color: #ffffff;
+        text-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+    }
+
+    .faq-header p {
+        color: #888;
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    /* --- FAQ CONTAINER --- */
+    .faq-container {
+        width: 100%;
+        max-width: 800px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* --- FAQ ITEM (CLEAN DARK GLASS) --- */
+    .faq-item {
+        /* RESTORED: Neutral dark glass (not orange) */
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 12px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .faq-item:hover {
+        background: rgba(255, 255, 255, 0.06);
+        border-color: rgba(255, 255, 255, 0.15);
+    }
+
+    /* --- QUESTION (BUTTON) --- */
+    .faq-question {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        text-align: left;
+    }
+
+    .faq-question span {
+        font-size: 1.1rem;
+        color: white;
+        font-weight: 500;
+        font-family: inherit;
+    }
+
+    /* The Plus Icon */
+    .faq-icon {
+        font-size: 1.5rem;
+        color: #666;
+        transition: transform 0.3s ease, color 0.3s ease;
+        line-height: 1;
+    }
+
+    /* --- ANSWER --- */
+    .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s cubic-bezier(0, 1, 0, 1);
+        padding: 0 25px;
+    }
+
+    .faq-answer p {
+        color: #aaa;
+        line-height: 1.6;
+        margin-bottom: 25px;
+        font-size: 1rem;
+    }
+
+    /* --- ACTIVE STATE (CLICK EFFECT) --- */
+    /* This is where the Orange comes in */
+    .faq-item.active {
+        /* Very subtle grey tint when open */
+        background: rgba(255, 255, 255, 0.05);
+        /* White/Grey Border to show it is selected */
+        border-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .faq-item.active .faq-answer {
+        max-height: 300px;
+    }
+
+    .faq-item.active .faq-icon {
+        transform: rotate(45deg);
+        color: #ffffff;
+        /* Icon turns white */
+    }
+
+    /* --- MOBILE RESPONSIVE --- */
+    @media (max-width: 900px) {
+        .faq-header h1 {
+            font-size: 2.2rem;
+            white-space: normal;
+            /* Allow wrapping on small phones */
+        }
+    }
+</style>

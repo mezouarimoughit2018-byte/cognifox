@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="fr-MA">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Automatisez les workflows complexes et évoluez plus rapidement avec Cognifox AI. Nous concevons des solutions d\'automatisation sur mesure qui éliminent les frictions manuelles.">
+    <meta name="keywords" content="Workflow Automation, AI Solutions, Digital Transformation, Cognifox">
+    <meta name="author" content="Cognifox">
+
+    <meta property="og:title" content="AI Workflow Automation | Scale Further | Cognifox">
+    <meta property="og:description" content="Débloquez une efficacité de niveau entreprise avec des workflows d\'automatisation IA sur mesure.">
+    <meta property="og:image" content="https://cognifoxai.com/images/logoweb.png">
+    <meta property="og:url" content="https://cognifoxai.com/automation.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/logoweb.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/logoweb.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/logoweb.png">
+    <link rel="shortcut icon" href="/images/logoweb.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "url": "https://cognifoxai.com",
+      "logo": "https://cognifoxai.com/images/logoweb.png",
+      "name": "Cognifox"
+    }
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DRGJGGBXQX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-DRGJGGBXQX');
+    </script>
+    <title>Automatisation des Workflows | Cognifox</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Open+Sans:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../style.css?v=6">
+    <link rel="stylesheet" href="../css/mobile-nav.css">
+    <link rel="icon" type="image/png" href="../images/logoweb.png">
+    <link rel="apple-touch-icon" href="../images/logoweb.png">
+    <link rel="preload" href="../images/logoweb.png" as="image">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #010102 !important;
+            color: #fff;
+        }
+
+        /* Ensure sections don't have white backgrounds unless specified */
+        section {
+            background-color: transparent;
+        }
+
+        /* Remove video glow */
+        .video-overlay-glow {
+            display: none !important;
+            opacity: 0 !important;
+        }
+
+        .hero-video-side::before,
+        .hero-video-side::after {
+            display: none !important;
+            opacity: 0 !important;
+        }
+    </style>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DRGJGGBXQX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-DRGJGGBXQX');
+    </script>
+    <link rel="alternate" hreflang="x-default" href="https://cognifoxai.com/">
+    <link rel="alternate" hreflang="en" href="https://cognifoxai.com/">
+    <link rel="alternate" hreflang="fr-MA" href="https://cognifoxai.com/fr/">
+</head>
+
+<body>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <canvas id="tech-canvas"></canvas>
+    <!-- NAVBAR COMPONENT -->
+    <header id="navbar" class="navbar fixed top-0 left-0 w-full z-50 transition-all duration-300 py-6 bg-transparent">
+        <div class="w-full pl-0 pr-2 md:px-6 flex justify-between items-center relative z-50">
+
+            <!-- 1. LOGO (Left) -->
+            <a href="index.html" class="logo flex items-center gap-2 z-50 relative ml-0 lg:ml-0">
+                <img src="../images/logo.png" alt="Cognifox Logo" class="h-24 w-auto">
+            </a>
+
+            <!-- 2. DESKTOP NAV LINKS (Middle, > 1280px) -->
+            <ul
+                class="nav-links hidden xl:flex items-center gap-12 list-none z-50 bg-white/[0.08] px-16 py-3 rounded-full border border-white/10 backdrop-blur-md">
+                <li>
+                    <a href="index.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">home
+                        page</a>
+                </li>
+                <li class="dropdown-parent group relative">
+                    <a href="#"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide flex items-center gap-1 py-2 cursor-pointer">
+                        Services
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="opacity-70 group-hover:rotate-180 transition-transform duration-200">
+                            <path d="m6 9 6 6 6-6" />
+                        </svg>
+                    </a>
+                    <!-- Dropdown Menu -->
+                    <ul class="dropdown-menu">
+                        <li><a href="service-voice-ai.html">Agents Vocaux IA</a></li>
+                        <li><a href="chat-bot.html">Chatbots</a></li>
+                        <li><a href="automation.html">Automatisation</a></li>
+                        <li><a href="web-development.html">Développement Web</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="About Us.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">À Propos</a>
+                </li>
+                <li>
+                    <a href="blog.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">Actualités</a>
+                </li>
+                <li>
+                    <a href="FAQ.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">FAQ</a>
+                </li>
+            </ul>
+
+            <!-- 3. RIGHT SIDE: Contact Button & Hamburger -->
+            <div class="flex items-center gap-4 z-50 nav-right-alignment">
+
+                <!-- Contact Us Button (Always Visible) -->
+                <!-- Language Switcher -->
+                <div class="flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-2 py-1 backdrop-blur-sm mr-2">
+                    <a href="../automation.html" class="text-[10px] font-medium tracking-tighter text-white/50 hover:text-white transition-colors px-2 py-1">EN</a>
+                    <a href="automation.html" class="text-[10px] font-bold tracking-tighter text-white bg-white/10 rounded-full px-2 py-1">FR</a>
+                </div>
+                <div class="nav-actions flex items-center">
+                    <a href="contact.html"
+                        class="bg-white text-black px-8 py-3 rounded-full text-base font-bold hover:bg-gray-200 transition-transform active:scale-95 shadow-lg">
+                        Contact Us
+                    </a>
+                </div>
+
+                <!-- Hamburger Button (Visible < 1536px) -->
+                <button id="mobile-menu-btn" class="hamburger-menu xl:hidden text-white focus:outline-none relative"
+                    aria-label="Toggle Menu">
+                    <svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                        <line x1="4" y1="18" x2="20" y2="18"></line>
+                    </svg>
+                    <svg id="icon-close" class="hidden" xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M18 6 6 18"></path>
+                        <path d="m6 6 12 12"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- 5. MOBILE FULLSCREEN MENU OVERLAY (PREMIUM) -->
+        <div id="mobile-menu" class="mobile-menu-overlay">
+            <button class="mobile-menu-close" aria-label="Close Menu">&times;</button>
+            <nav class="mobile-nav-links">
+                <a href="index.html" class="mobile-link">Accueil</a>
+                <a href="service-voice-ai.html" class="mobile-link">Agents Vocaux IA</a>
+                <a href="chat-bot.html" class="mobile-link">Chatbots</a>
+                <a href="automation.html" class="mobile-link">Automatisation</a>
+                <a href="web-development.html" class="mobile-link">Développement Web</a>
+                <a href="About Us.html" class="mobile-link">À Propos</a>
+                <a href="blog.html" class="mobile-link">Actualités</a>
+                <a href="FAQ.html" class="mobile-link">FAQ</a>
+                <a href="contact.html" class="mobile-link mobile-contact-btn">Contactez-nous</a>
+            </nav>
+        </div>
+    </header>
+
+    <header class="hero automation-hero">
+        <div class="hero-container split animate-on-scroll reveal-up">
+
+            <!-- Text Content (Left) -->
+            <div class="hero-content-side">
+
+                <h1 class="hero-title-static">
+                    Transformez votre Entreprise en <br>
+                    <span>Machine Intelligente (IA).</span>
+                </h1>
+
+                <p class="hero-subtext">
+                    Automatisez les workflows, optimisez les opérations et évoluez plus rapidement avec nos solutions IA.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn-nav btn-white">Contactez-nous</a>
+                    <a href="contact.html" class="btn-nav btn-secondary">Obtenez votre audit d\'automatisation gratuit</a>
+                </div>
+            </div>
+
+            <!-- Video Visual (Right) -->
+            <div class="hero-video-side">
+                <div class="video-wrapper">
+                    <video autoplay loop muted playsinline class="hero-abstract-video">
+                        <source src="../images/vecteezy_dark-abstract-3d-form-resembling-a-crystal-or-fluid_72164714.mp4"
+                            type="video/mp4">
+                    </video>
+                    <div class="video-overlay-glow"></div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <div class="is-this-you-wrapper" id="is-this-you-trigger">
+        <section class="is-this-you-section">
+            <!-- Pain Points (Scattered around) -->
+            <div class="pain-point pp-1">Vous avez besoin d\'IA, mais ne savez <br> par où commencer</div>
+            <div class="pain-point pp-2">Difficile d\'évoluer <br> sans automatisation</div>
+            <div class="pain-point pp-3">Les coûts opérationnels <br> élevés réduisent les marges</div>
+            <div class="pain-point pp-4">Les flux manuels <br> vous ralentissent</div>
+
+            <div class="container-narrow animate-on-scroll reveal-blur">
+                <h2 class="is-this-you-text">Est-ce <span>Vous ?</span></h2>
+            </div>
+
+            <!-- Glow background -->
+            <div class="is-this-you-glow"></div>
+        </section>
+    </div>
+
+    <section class="features-section" id="features">
+        <div class="features-container">
+            <div class="features-header">
+                <span class="features-label animate-on-scroll reveal-blur">// FONCTIONNALITÉS</span>
+                <h2 class="features-title animate-on-scroll reveal-blur delay-100">Tout ce dont vous avez besoin pour <br> Gérer le Travail Sans Effort</h2>
+            </div>
+
+            <div class="features-grid">
+                <!-- Row 1: 2 Columns -->
+                <div class="feature-card feature-wide dotted-glow-card animate-on-scroll reveal-up" id="beam-container">
+                    <!-- Text Overlay Top -->
+                    <div class="card-overlay-top">
+                        <h3>Orchestration Intelligente</h3>
+                        <p>Acheminez les tâches vers les bons outils instantanément. Cognifox agit comme le cerveau central qui relie toute votre stack technologique grâce à une logique simple.</p>
+                    </div>
+
+                    <!-- Beam Playground -->
+                    <div class="beam-playground">
+
+                        <!-- Col 1: Source -->
+                        <div id="node-source" class="beam-node-source">
+                            <img src="../images/webhook.png" alt="Webhook">
+                        </div>
+
+                        <!-- Col 2: Connected Badge -->
+                        <div id="node-connected" class="beam-badge">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-brain">
+                                <path
+                                    d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+                                <path
+                                    d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+                                <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
+                            </svg>
+                        </div>
+
+                        <!-- Col 3: App Grid -->
+                        <div class="beam-app-grid">
+                            <!-- Top Branch -->
+                            <div class="beam-branch">
+                                <div id="node-notion" class="beam-app-icon"><img src="../images/salesforce-logo.png"
+                                        alt="Notion">
+                                </div>
+                                <div id="node-supabase" class="beam-app-icon"><img src="../images/gmail.png"
+                                        alt="Supabase"></div>
+                            </div>
+
+                            <!-- Mid Branch -->
+                            <div class="beam-branch">
+                                <div id="node-slack" class="beam-app-icon"><img src="../images/slack.png" alt="Slack">
+                                </div>
+                                <div id="node-openai" class="beam-app-icon"><img src="../images/human.png" alt="OpenAI">
+                                </div>
+                            </div>
+
+                            <!-- Bot Branch -->
+                            <div class="beam-branch">
+                                <div id="node-linear" class="beam-app-icon"><img src="../images/hubspot-logo.png"
+                                        alt="Linear"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="feature-card feature-wide audit-trail-card animate-on-scroll reveal-up delay-100">
+                    <!-- Text Overlay Top -->
+                    <div class="card-overlay-top">
+                        <h3>Tour de Contrôle</h3>
+                        <p>Surveillez les agents actifs, suivez le ROI et intervenez en temps réel. Obtenez une visibilité totale sur chaque conversation depuis un centre de commande unique.</p>
+                    </div>
+
+                    <div class="feature-visual">
+                        <img src="../images/zoomdash.png" alt="Audit Showcase" class="audit-trail-img">
+                    </div>
+                </div>
+
+                <!-- Row 2: Wraps because 4+4+6 > 12 -->
+                <div class="feature-card feature-small animate-on-scroll reveal-up">
+                    <!-- Text Overlay Top -->
+                    <div class="card-overlay-top">
+                        <h3>Connaissance Instantanée</h3>
+                    </div>
+                    <!-- Text Overlay Bottom -->
+                    <div class="card-overlay-bottom">
+                        <p>Importez des PDF, des URL ou des Docs. Votre agent se forme sur vos données d\'entreprise en quelques secondes, et non en plusieurs mois.</p>
+                    </div>
+
+                    <!-- AI Training Visual -->
+                    <div class="feature-visual training-visual-container">
+
+                        <div class="training-core">
+                            <div class="mind-orb">
+                                <img src="../images/cogni-Photoroom.png" alt="Cognifox"
+                                    style="width: 50px; height: 50px; object-fit: contain;">
+                            </div>
+                            <!-- Orbiting data nodes (Icons) -->
+                            <div class="orbit-node node-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-file-text">
+                                    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+                                    <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                                    <path d="M10 9H8" />
+                                    <path d="M16 13H8" />
+                                    <path d="M16 17H8" />
+                                </svg>
+                            </div>
+                            <div class="orbit-node node-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-globe">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 2a14.5 14.5 0 0 0 0 20" />
+                                    <path d="M2 12h20" />
+                                    <path d="M12 2a14.5 14.5 0 0 1 0 20" />
+                                </svg>
+                            </div>
+                            <div class="orbit-node node-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-file">
+                                    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+                                    <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                                </svg>
+                            </div>
+                            <div class="orbit-ring"></div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="feature-card feature-small damn-good-card animate-on-scroll reveal-up delay-100">
+                    <!-- Text Overlay Top -->
+                    <div class="card-overlay-top">
+                        <h3>Compatibilité Universelle</h3>
+                    </div>
+                    <!-- Text Overlay Bottom -->
+                    <div class="card-overlay-bottom">
+                        <p>Fonctionne nativement avec les outils que vous utilisez déjà. Intégrations transparentes avec HubSpot, Salesforce, Slack et plus de 5 000 autres logiciels.</p>
+                    </div>
+
+                    <!-- Ripple Background -->
+                    <div class="card-ripples"></div>
+
+                    <!-- Scanning Beam -->
+                    <div class="scanning-line-container">
+                        <div class="scanning-line"></div>
+                        <div class="scanning-particles"></div>
+                    </div>
+
+                    <div class="feature-visual card-visual-content">
+                        <div class="icon-row">
+
+                            <!-- 1. Google Drive -->
+                            <button class="icon-btn" aria-label="Google Drive">
+                                <img src="../images/Google_Drive_logo.png" alt="Google Drive">
+                            </button>
+                            <!-- 2. GoHighLevel -->
+                            <button class="icon-btn" aria-label="GoHighLevel">
+                                <img src="../images/go-high-level.png" alt="GoHighLevel">
+                            </button>
+                            <!-- 3. HubSpot (Active) -->
+                            <button class="icon-btn active center-icon" aria-label="HubSpot">
+                                <img src="../images/hubspot-logo.png" alt="HubSpot">
+                            </button>
+                            <!-- 4. Salesforce -->
+                            <button class="icon-btn" aria-label="Salesforce">
+                                <img src="../images/salesforce-logo.png" alt="Salesforce">
+                            </button>
+                            <!-- 5. WhatsApp -->
+                            <button class="icon-btn" aria-label="WhatsApp">
+                                <img src="../images/whatsapp-logo.png" alt="WhatsApp">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Load Interactive Script -->
+                <script src="../js/interactive-card.js"></script>
+
+                <div class="feature-card feature-small smart-task-card animate-on-scroll reveal-up delay-200">
+                    <!-- Text Overlay Top -->
+                    <div class="card-overlay-top">
+                        <h3>Pouls en Temps Réel</h3>
+                        <p>Soyez informé dès qu\'un prospect convertit, qu\'un paiement est traité ou qu\'une intervention humaine est nécessaire. Ne manquez jamais un moment critique.</p>
+                    </div>
+
+                    <div class="feature-visual">
+                        <!-- Animated Notification List -->
+                        <div class="notification-list-container" id="notification-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SECTORS SECTION -->
+    <section class="sectors-section">
+        <style>
+            .sectors-section {
+                background: linear-gradient(to bottom, transparent, #000 200px);
+                margin-top: -150px;
+                padding: 150px 20px 100px;
+                color: #ffffff;
+                position: relative;
+                z-index: 10;
+                overflow: hidden;
+            }
+
+            .sectors-container {
+                max-width: 1400px;
+                margin: 0 auto;
+                display: flex;
+                flex-direction: column;
+                gap: 60px;
+            }
+
+            .sectors-header {
+                max-width: 600px;
+            }
+
+            .sector-badge {
+                display: inline-block;
+                padding: 6px 12px;
+                border: 1px solid rgba(255, 255, 255, 0.2);
+                border-radius: 30px;
+                font-size: 0.75rem;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+                margin-bottom: 24px;
+                color: rgba(255, 255, 255, 0.8);
+                background: rgba(255, 255, 255, 0.05);
+                backdrop-filter: blur(10px);
+                font-weight: 600;
+            }
+
+            .sectors-header h2 {
+                font-size: 3rem;
+                line-height: 1.1;
+                margin-bottom: 24px;
+                font-weight: 700;
+                color: #ffffff;
+            }
+
+            .sectors-header p {
+                font-size: 1.1rem;
+                line-height: 1.6;
+                color: #a1a1aa;
+                margin-bottom: 32px;
+            }
+
+            .btn-learn-more {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                padding: 12px 24px;
+                background: #5b21b6;
+                color: #fff;
+                border: none;
+                border-radius: 8px;
+                font-weight: 600;
+                font-size: 0.9rem;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                text-decoration: none;
+            }
+
+            .btn-learn-more:hover {
+                background: #4c1d95;
+                transform: translateY(-2px);
+            }
+
+            /* Horizontal Scroll */
+            .sectors-carousel-wrapper {
+                position: relative;
+                width: 100%;
+            }
+
+            .sectors-carousel {
+                display: flex;
+                gap: 24px;
+                overflow-x: auto;
+                padding-bottom: 20px;
+                scroll-snap-type: x mandatory;
+                scrollbar-width: none;
+                /* Firefox */
+                -ms-overflow-style: none;
+                /* IE 10+ */
+            }
+
+            .sectors-carousel::-webkit-scrollbar {
+                display: none;
+                /* Chrome/Safari */
+            }
+
+            .sector-card {
+                min-width: 400px;
+                height: 400px;
+                border-radius: 24px;
+                overflow: hidden;
+                scroll-snap-align: start;
+                display: flex;
+                flex-direction: column;
+                position: relative;
+                color: #fff;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+                transition: transform 0.3s ease;
+            }
+
+            .sector-card:hover {
+                transform: translateY(-5px);
+            }
+
+            .card-image {
+                width: 100%;
+                height: 100%;
+                position: absolute;
+                top: 0;
+                left: 0;
+                z-index: 1;
+            }
+
+            .card-image::after {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(to bottom, rgba(153, 130, 173, 0.4), rgba(105, 64, 136, 0.7));
+                mix-blend-mode: overlay;
+                pointer-events: none;
+                z-index: 2;
+            }
+
+            .card-image img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.5s ease;
+                filter: grayscale(100%) brightness(0.6) contrast(1.2);
+                /* B&W base with contrast for overlay */
+            }
+
+            .sector-card:hover .card-image img {
+                transform: scale(1.05);
+            }
+
+            .card-content {
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                padding: 32px 24px;
+                background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.6) 50%, transparent 100%);
+                z-index: 2;
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-end;
+            }
+
+            .card-content h3 {
+                font-size: 1.5rem;
+                margin-bottom: 8px;
+                font-weight: 700;
+            }
+
+            .card-content p {
+                font-size: 0.95rem;
+                color: rgba(255, 255, 255, 0.8);
+                line-height: 1.5;
+            }
+
+            /* Navigation Buttons */
+            .carousel-nav {
+                display: flex;
+                gap: 12px;
+                margin-top: 20px;
+                justify-content: flex-end;
+            }
+
+            .nav-btn {
+                width: 48px;
+                height: 48px;
+                border-radius: 50%;
+                border: 1px solid rgba(255, 255, 255, 0.2);
+                background: rgba(255, 255, 255, 0.05);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+                transition: all 0.2s;
+                color: #fff;
+            }
+
+            .nav-btn:hover {
+                background: rgba(255, 255, 255, 0.1);
+                border-color: rgba(255, 255, 255, 0.3);
+            }
+
+            @media (max-width: 768px) {
+                .sectors-section {
+                    margin-top: -50px;
+                    padding-top: 100px;
+                }
+
+                .sectors-header h2 {
+                    font-size: 2.5rem;
+                }
+
+                .sector-card {
+                    min-width: 300px;
+                    height: 350px;
+                }
+            }
+
+            /* Animation */
+            .sectors-header.animate-on-scroll,
+            .sectors-carousel-wrapper.animate-on-scroll {
+                opacity: 0;
+                transform: translateY(40px);
+                transition: all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+            }
+
+            .sectors-header.is-visible,
+            .sectors-carousel-wrapper.is-visible {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+            .sectors-carousel-wrapper.animate-on-scroll {
+                transition-delay: 0.2s;
+            }
+        </style>
+        <div class="sectors-container">
+            <div class="sectors-header animate-on-scroll">
+                <span class="sector-badge">SOLUTIONS PAR SECTEUR</span>
+                <h2>Conçu pour Évoluer dans Tous les Secteurs</h2>
+                <p>De la conformité dans le domaine de la santé aux ventes automobiles, nos agents IA sont pré-entraînés sur les connaissances et les workflows spécifiques à votre secteur. Déployez plus rapidement grâce à des modèles conçus pour vos besoins.</p>
+                <div style="display: flex; justify-content: space-between; align-items: flex-end;">
+                    <a href="contact.html" class="btn-learn-more">
+                        Contact Us <i data-lucide="arrow-right" style="width: 16px;"></i>
+                    </a>
+                    <div class="carousel-nav">
+                        <button class="nav-btn prev-sector"><i data-lucide="arrow-left"></i></button>
+                        <button class="nav-btn next-sector"><i data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sectors-carousel-wrapper animate-on-scroll">
+                <div class="sectors-carousel">
+                    <!-- Card 1: E-Commerce & Retail -->
+                    <div class="sector-card">
+                        <div class="card-image">
+                            <!-- Using e-commerce.jpg -->
+                            <img src="../images/e-commerce.jpg" alt="E-Commerce & Retail">
+                        </div>
+                        <div class="card-content">
+                            <h3>E-Commerce et Retail</h3>
+                            <p>Récupérez les paniers abandonnés et personnalisez l\'expérience d\'achat 24h/24 et 7j/7. Transformez les simples visiteurs en clients fidèles et réguliers de manière automatisée, sans augmenter vos effectifs de support.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Legal & Professional Services -->
+                    <div class="sector-card">
+                        <div class="card-image">
+                            <!-- Using legal.jpg -->
+                            <img src="../images/legal.jpg" alt="Legal & Professional Services">
+                        </div>
+                        <div class="card-content">
+                            <h3>Services Juridiques et Pro</h3>
+                            <p>Automatisez l\'accueil des clients, la recherche de documents et la planification des rendez-vous. Permettez à vos associés de se concentrer sur les heures facturables, tandis que l\'IA gère les lourdeurs administratives.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Hotels -->
+                    <div class="sector-card">
+                        <div class="card-image">
+                            <!-- Using hotel.jpg -->
+                            <img src="../images/hotel.jpg" alt="Hotels">
+                        </div>
+                        <div class="card-content">
+                            <h3>Hôtellerie</h3>
+                            <p>Offrez une expérience de conciergerie digitale 5 étoiles à grande échelle. Gérez les réservations, les demandes de service d\'étage et les commodités des clients instantanément, dans toutes les langues parlées par vos visiteurs.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Recruitment & HR -->
+                    <div class="sector-card">
+                        <div class="card-image">
+                            <!-- Using hr.jpg -->
+                            <img src="../images/hr.jpg" alt="Recruitment & HR">
+                        </div>
+                        <div class="card-content">
+                            <h3>Recrutement et RH</h3>
+                            <p>Triez des milliers de CV en quelques secondes et planifiez automatiquement les entretiens. Nos agents répondent à la FAQ des candidats 24h/24 et 7j/7, garantissant que vous ne manquiez jamais les meilleurs talents pour cause de délais.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Healthcare -->
+                    <div class="sector-card">
+                        <div class="card-image">
+                            <!-- Using clinic.jpg -->
+                            <img src="../images/clinic.jpg" alt="Healthcare">
+                        </div>
+                        <div class="card-content">
+                            <h3>Santé</h3>
+                            <p>Engagement patient conforme aux normes. Automatisez la prise de rendez-vous, le renouvellement d\'ordonnances et le tri afin de libérer le personnel pour les soins aux patients.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Logistics -->
+                    <div class="sector-card">
+                        <div class="card-image">
+                            <!-- Using suply chain.jpg -->
+                            <img src="../images/suply chain.jpg" alt="Logistics & Supply Chain">
+                        </div>
+                        <div class="card-content">
+                            <h3>Logistique et Supply Chain</h3>
+                            <p>Suivez les expéditions et coordonnez les chauffeurs instantanément. Notre IA gère les mises à jour de statut et le routage des dispatchs 24h/24 et 7j/7 pour maintenir votre chaîne d\'approvisionnement en mouvement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const carousel = document.querySelector('.sectors-carousel');
+                const prevBtn = document.querySelector('.prev-sector');
+                const nextBtn = document.querySelector('.next-sector');
+
+                if (carousel && prevBtn && nextBtn) {
+                    prevBtn.addEventListener('click', () => {
+                        carousel.scrollBy({ left: -424, behavior: 'smooth' });
+                    });
+
+                    nextBtn.addEventListener('click', () => {
+                        carousel.scrollBy({ left: 424, behavior: 'smooth' });
+                    });
+                }
+                lucide.createIcons();
+            });
+        </script>
+    </section>
+    <!-- DASHBOARD SHOWCASE SECTION -->
+    <section class="dashboard-showcase-section animate-on-scroll reveal-zoom">
+        <div class="showcase-container">
+
+            <div class="showcase-header">
+
+                <h2 class="showcase-title">Personnalisation sans effort <br> pour vos projets uniques.</h2>
+                <p class="showcase-subtitle">La personnalisation est essentielle au succès de tout projet, car chaque projet présente ses exigences et ses défis spécifiques.</p>
+            </div>
+
+            <div class="dashboard-visual-wrapper">
+                <div class="dashboard-interface">
+                    <img src="../images/dashboard.png" alt="Dashboard Interface" class="dashboard-img">
+                </div>
+                <!-- Ambient Glow Behind Dashboard -->
+                <div class="dashboard-glow"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MOBILE APP SHOWCASE SECTION -->
+    <section class="mobile-showcase-section">
+        <div class="mobile-container">
+            <div class="mobile-grid">
+                <!-- Left: Phone Mockup -->
+                <div class="mobile-visual animate-on-scroll reveal-left">
+                    <div class="phone-mockup">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <img src="../images/cognifox-os-mobile.png" alt="Cognifox Mobile App" class="phone-app-img">
+                        </div>
+                    </div>
+                    <!-- Glow behind phone -->
+                    <div class="mobile-glow"></div>
+                </div>
+
+                <!-- Right: Content -->
+                <div class="mobile-content animate-on-scroll reveal-right">
+                    <h2 class="mobile-title">Tableaux de Bord Sur Mesure <br>Conçus pour Vous.</h2>
+                    <p class="mobile-description">
+                        Nous concevons et déployons des interfaces sur mesure qui s\'adaptent parfaitement aux besoins uniques de votre projet, garantissant une expérience fluide sur ordinateur comme sur mobile.
+                    </p>
+                    <ul class="mobile-features-list">
+                        <li>
+                            <span class="check-icon">✓</span> Mise en Page de Grille Sur Mesure
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span> Optimisation Mobile-First
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span> Contrôle Multi-Plateforme
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="btn-mobile-cta">OBTENEZ VOTRE BORD SUR MESURE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bento-section animate-on-scroll">
+        <div class="bento-header">
+            <h2>Pourquoi les Marques Visionnaires Choisissent <br> Cognifox</h2>
+            <p>Nous ne nous contentons pas de créer des logiciels, nous concevons des écosystèmes digitaux. Des sites web à fort taux de conversion à l\'automatisation invisible, nous transformons vos opérations manuelles en un moteur de croissance évolutif.</p>
+        </div>
+
+        <div class="bento-grid">
+            <!-- 1. ROI -->
+            <div class="bento-card card-roi animate-on-scroll">
+                <h3>Du Chaos à la Clarté en Quelques Semaines</h3>
+                <p>Nous déployons des infrastructures numériques personnalisées (sites web, automatisations et CRM) qui génèrent immédiatement un ROI mesurable.</p>
+                <div class="roi-chart">
+                    <!-- Background Grid -->
+                    <div class="chart-grid">
+                        <div class="grid-line"></div>
+                        <div class="grid-line"></div>
+                        <div class="grid-line"></div>
+                        <div class="grid-line"></div>
+                    </div>
+
+                    <!-- Y Axis -->
+                    <div class="chart-y-axis">
+                        <span>20k</span>
+                        <span>15k</span>
+                        <span>10k</span>
+                    </div>
+
+                    <!-- Floating Badge -->
+                    <div class="revenue-badge">
+                        <span class="badge-value">+35%</span>
+                        <span class="badge-label">Revenu mensuel</span>
+                    </div>
+
+                    <!-- SVG Curve -->
+                    <svg class="revenue-svg" viewBox="0 0 200 130" preserveAspectRatio="none">
+                        <!-- Smooth Exponential Curve -->
+                        <path class="revenue-path" d="M0,120 C60,118 120,90 200,20" />
+                    </svg>
+
+                    <!-- HTML End Point (Never distorts) -->
+                    <div class="revenue-end-dot-html"></div>
+
+                    <!-- X Axis -->
+                    <div class="chart-x-axis">
+                        <span>Aug</span>
+                        <span>Sept</span>
+                        <span>Oct</span>
+                        <span>Nov</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Security -->
+            <div class="bento-card card-security animate-on-scroll">
+                <h3>Confidentialité Sans Compromis</h3>
+                <p>Vos données vous appartiennent. Nous appliquons des contrôles d\'accès stricts et des protocoles de gestion sécurisée des données, garantissant que vos informations commerciales sensibles ne sont jamais exposées ni partagées.</p>
+                <img src="../images/security.jpg" alt="Certified Security & Compliance" class="security-img">
+            </div>
+
+            <!-- 3. Reliability -->
+            <div class="bento-card card-reliability animate-on-scroll">
+                <h3>Efficacité Opérationnelle Inégalée</h3>
+                <p>Nos workflows intelligents fonctionnent 24h/24 et 7j/7, éliminant l\'erreur humaine et les frictions. Nous développons des systèmes qui gèrent les tâches lourdes pour que votre équipe puisse se concentrer sur la conclusion des ventes.</p>
+                <div class="reliability-metrics">
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="115" data-suffix="%" data-prefix="">0</span>
+                        <span class="metric-label">Gain d\'Efficacité</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="24" data-start="0" data-suffix="/7"
+                            data-prefix="">24/7</span>
+                        <span class="metric-label">Disponibilité du Système</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="35" data-suffix="%" data-prefix="+">0</span>
+                        <span class="metric-label">Taux de Conversion</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Designed for CX -->
+            <div class="bento-card card-cx animate-on-scroll">
+                <h3>Contrôle & Visibilité Totals</h3>
+                <p>Nos tableaux de bord personnalisés vous offrent des analyses en temps réel et un contrôle direct sur chaque processus automatisé et chaque agent.</p>
+                <div class="toggle-list">
+                    <div class="toggle-item"><span>Analyses en Temps Réel</span>
+                        <div class="toggle-switch"></div>
+                    </div>
+                    <div class="toggle-item"><span>Automatisation</span>
+                        <div class="toggle-switch"></div>
+                    </div>
+                    <div class="toggle-item"><span>Scoring des Leads</span>
+                        <div class="toggle-switch"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Embedded CTA -->
+        <div class="bento-cta-wrapper">
+            <h2 class="bento-cta-text">Ne Vous Contentez Pas de Concourir<br>Dominez avec la Précision<br>Digitale.</h2>
+            <a href="contact.html" class="bento-cta-btn">
+                Contact Us
+                <span class="cta-icon-circle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <!-- THE COGNIFOX FRAMEWORK SECTION -->
+    <section class="process-section" id="process">
+        <div class="process-container">
+            <div class="process-header animate-on-scroll reveal-blur">
+                <h2 class="process-headline">
+                    THE COGNIFOX <br>
+                    <span class="magic-text">FRAMEWORK</span>
+                </h2>
+            </div>
+
+            <div class="process-timeline">
+                <div class="process-item animate-on-scroll">
+                    <div class="step-indicator">
+                        <div class="step-number">01</div>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="process-details">
+                        <h3>AUDIT & ANALYSE</h3>
+                        <p>Nous disséquons vos opérations actuelles pour identifier précisément où les tâches manuelles vous ralentissent et où l\'automatisation générera le ROI le plus élevé.</p>
+                    </div>
+                </div>
+
+                <div class="process-item animate-on-scroll">
+                    <div class="step-indicator">
+                        <div class="step-number">02</div>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="process-details">
+                        <h3>ARCHITECTURE DE SOLUTION</h3>
+                        <p>Nous ne faisons pas de devinettes. Nous concevons une feuille de route digitale sur mesure en élaborant les agents IA spécifiques, les workflows et les interfaces personnalisées dont votre entreprise a besoin.</p>
+                    </div>
+                </div>
+
+                <div class="process-item animate-on-scroll">
+                    <div class="step-indicator">
+                        <div class="step-number">03</div>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="process-details">
+                        <h3>INTÉGRATION & DÉPLOIEMENT</h3>
+                        <p>Nous donnons vie à votre système. Notre équipe intègre la nouvelle main-d\'œuvre digitale dans vos outils existants avec zéro perturbation pour votre activité quotidienne.</p>
+                    </div>
+                </div>
+
+                <div class="process-item animate-on-scroll">
+                    <div class="step-indicator">
+                        <div class="step-number">04</div>
+                    </div>
+                    <div class="process-details">
+                        <h3>SURVEILLANCE & ÉVOLUTION</h3>
+                        <p>Le lancement n\'est que le premier jour. Nous surveillons les performances en temps réel et affinons continuellement vos algorithmes pour garantir une efficacité exponentielle au fil du temps.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORLD MAP SECTION -->
+    <section class="world-map-section animate-on-scroll reveal-blur">
+        <div class="map-container-wrapper">
+            <div class="map-header">
+                <h2>Collaboration Sans Frontières</h2>
+                <p>Nous collaborons avec des entreprises ambitieuses à travers le monde, en fournissant des solutions IA d\'élite, quelle que soit votre localisation.</p>
+            </div>
+            <div class="world-map-container" id="worldMapContainer">
+                <img src="../images/worldmap.png" alt="World Map" class="world-map-bg">
+                <!-- SVG Overlay injected here by JS -->
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-split-section" id="contact">
+
+        <div class="contact-glow-bg"></div>
+
+        <div class="contact-content-wrapper">
+
+            <div class="contact-left animate-on-scroll">
+
+                <div class="contact-badge-pill">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                        <line x1="12" y1="17" x2="12.01" y2="17" />
+                    </svg>
+                    <span>Contact</span>
+                </div>
+
+                <h2 class="split-title">Get in touch</h2>
+                <p class="split-desc">
+                    Have questions or ready to transform your business with AI automation?
+                </p>
+
+                <div class="contact-cards-stack">
+
+                    <a href="mailto:hello@cognifoxai.com" class="info-card-row">
+                        <div class="icon-circle">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect width="20" height="16" x="2" y="4" rx="2" />
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="label">Email us</span>
+                            <span class="value">hello@cognifoxai.com</span>
+                        </div>
+                        <div class="arrow-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
+                        </div>
+                    </a>
+
+                    <a href="tel:+15551234567" class="info-card-row">
+                        <div class="icon-circle">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="label">Call us</span>
+                            <span class="value">+212 764821764</span>
+                        </div>
+                        <div class="arrow-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
+                        </div>
+                    </a>
+
+                    <div class="info-card-row">
+                        <div class="icon-circle">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="label">Our location</span>
+                            <span class="value">Morocco</span>
+                        </div>
+                        <div class="arrow-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="contact-right animate-on-scroll delay-200">
+                <form class="glass-modern-form" id="contact-form">
+
+                    <div class="form-group">
+                        <input type="text" name="name" class="dark-input" placeholder="Nom complet" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" name="email" class="dark-input" placeholder="Adresse email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" name="budget" class="dark-input" placeholder="Budget estimé" required>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea name="message" class="dark-input" rows="18"
+                            placeholder="Parlez-nous de votre projet..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit-white">Soumettre la demande</button>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+    <section class="blog-section" id="blog">
+        <div class="section-container">
+
+            <div class="section-header center-text animate-on-scroll">
+                <h2 class="section-title">Check our Latest <span class="highlight">Actualités</span></h2>
+            </div>
+
+            <div class="blog-stack">
+
+                <article class="blog-card animate-on-scroll delay-100">
+                    <div class="blog-bg" style="background-image: url(\'../images/article.jpg\');">
+                        <div class="blog-overlay gradient-orange"></div>
+                    </div>
+
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">Oct 12, 2025</span>
+                        </div>
+
+                        <h3>La Fin du Formulaire Statique</h3>
+                        <p>Voici pourquoi le formulaire statique se meurt et pourquoi les agents vocaux intelligents sont la nouvelle norme.
+                        </p>
+
+                        <div class="blog-tags">
+                            <span>#ContentStrategy</span>
+                            <span>#AI Agents</span>
+                        </div>
+                    </div>
+
+                    <a href="article.html" class="blog-link-overlay" aria-label="Read Article"></a>
+                </article>
+
+                <article class="blog-card animate-on-scroll delay-200">
+                    <div class="blog-bg" style="background-image: url(\'../images/website-creation.jpg\');">
+                        <div class="blog-overlay gradient-blue"></div>
+                    </div>
+
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">Sep 28, 2025</span>
+                        </div>
+
+                        <h3>Les Fondations Digitales</h3>
+                        <p>Votre site web n\'est plus une simple destination ; il est le système nerveux central de l\'ensemble de votre opération.</p>
+
+                        <div class="blog-tags">
+                            <span>#WebDev</span>
+                            <span>#Web Design</span>
+                        </div>
+                    </div>
+
+                    <a href="article4.html" class="blog-link-overlay" aria-label="Read Article"></a>
+                </article>
+
+                <article class="blog-card animate-on-scroll delay-300">
+                    <div class="blog-bg" style="background-image: url(\'../images/transformation-digital.jpg\');">
+                        <div class="blog-overlay gradient-dark"></div>
+                    </div>
+
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">Aug 15, 2025</span>
+                            <span class="blog-dot">•</span>
+                            <span class="blog-category">Design Systems</span>
+                        </div>
+
+                        <h3>Transformation Digitale 2.0</h3>
+                        <p>Créer un langage visuel unifié qui maintient la cohérence entre les équipes mondiales et de multiples produits.</p>
+
+                        <div class="blog-tags">
+                            <span>#UI/UX</span>
+                            <span>#TeamScaling</span>
+                        </div>
+                    </div>
+
+                    <a href="digital-transformation-agentic-autonomy-2026.html" class="blog-link-overlay"
+                        aria-label="Read Article"></a>
+                </article>
+
+            </div>
+
+            <div class="center-btn-wrapper animate-on-scroll delay-300">
+                <a href="blog.html" class="view-all-posts">Voir Tous les Articles →</a>
+            </div>
+
+        </div>
+    </section>
+    <script src="../js/main.js" defer></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // IS THIS YOU? SCROLL LOGIC
+            const ityWrapper = document.getElementById('is-this-you-trigger');
+            if (ityWrapper) {
+                const painPoints = ityWrapper.querySelectorAll('.pain-point');
+
+                window.addEventListener('scroll', () => {
+                    const rect = ityWrapper.getBoundingClientRect();
+                    const wrapperHeight = ityWrapper.offsetHeight;
+                    const windowHeight = window.innerHeight;
+
+                    // Calculate progress through the wrapper (0 to 1)
+                    let progress = -rect.top / (wrapperHeight - windowHeight);
+                    progress = Math.max(0, Math.min(1, progress));
+
+                    // Step-based visibility (4 steps for 4 pain points)
+                    const steps = [
+                        { start: 0.1, end: 0.35 }, // PP1
+                        { start: 0.3, end: 0.55 }, // PP2
+                        { start: 0.5, end: 0.75 }, // PP3
+                        { start: 0.7, end: 0.95 }  // PP4
+                    ];
+
+                    painPoints.forEach((pp, index) => {
+                        const step = steps[index];
+                        if (progress >= step.start && progress <= step.end) {
+                            pp.style.opacity = '1';
+                            pp.style.transform = 'scale(1)';
+                        } else if (progress > step.end) {
+                            pp.style.opacity = '0';
+                            pp.style.transform = 'scale(1.05)';
+                        } else {
+                            pp.style.opacity = '0';
+                            pp.style.transform = 'scale(0.9)';
+                        }
+                    });
+                });
+            }
+
+            // DASHBOARD SCROLL ACTIVATION
+            const dashboard = document.querySelector('.dashboard-interface');
+            if (dashboard) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            dashboard.classList.add('scrolled');
+                        } else {
+                            dashboard.classList.remove('scrolled');
+                        }
+                    });
+                }, {
+                    threshold: 0.2,
+                    rootMargin: "-15% 0px -15% 0px"
+                }); // Trigger when inside the center 70% of viewport
+
+                observer.observe(dashboard);
+            }
+
+            // DOTTED GLOW EFFECT
+            const glowCard = document.querySelector('.dotted-glow-card');
+            if (glowCard && typeof DottedGlowBackground !== 'undefined') {
+                new DottedGlowBackground(glowCard, {
+                    color: "rgba(255, 255, 255, 0.2)",
+                    glowColor: "#b862e6",
+                    radius: 1.5,
+                    gap: 15
+                });
+            }
+        });
+    </script>
+    <script src="../js/dotted-glow.js"></script>
+    <script src="../js/world-map.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // Init World Map
+            const mapContainer = document.getElementById('worldMapContainer');
+            if (mapContainer && typeof WorldMapAnimation !== 'undefined') {
+                new WorldMapAnimation(mapContainer, {
+                    lineColor: "#8a2be2", // Purple to match theme
+                    dots: [
+                        { start: { lat: 20.7128, lng: -74.0060 }, end: { lat: 17.5074, lng: -6.1278 } }, // NY -> London
+                        { start: { lat: 17.5074, lng: -6.1278 }, end: { lat: 30.6139, lng: -0.2278 } }, // London -> Delhi
+                        { start: { lat: 17.5074, lng: -6.1278 }, end: { lat: 13.521, lng: 43 } }, // Delhi -> Singapore
+                        { start: { lat: 20.7128, lng: -74.0060 }, end: { lat: 34.0522, lng: -118.2437 } }, // NY -> LA
+                        { start: { lat: 13.521, lng: 43 }, end: { lat: 23.521, lng: 80 } }, // Delhi -> Singapore
+                        { start: { lat: 17.5074, lng: -6.1278 }, end: { lat: -33.9249, lng: 18.4241 } }  // London -> Cape Town
+                    ]
+                });
+            }
+        });
+    </script>
+
+    <footer id="global-footer"></footer>
+
+    <script src="../js/animated-notifications.js"></script>
+    <script src="../js/animated-beam.js"></script>
+    <!-- <script src="js/chat-bubble.js"></script> --> <!-- Chatbot disabled until HTTPS webhook is ready -->
+    <script src="../js/form-handler.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

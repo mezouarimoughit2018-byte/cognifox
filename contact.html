@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Ready to transform your business? Contact Cognifox today for a free operations audit and discover how our AI solutions can help you scale.">
+    <meta name="keywords" content="Contact Cognifox, AI Audit, Business Automation, Get in Touch">
+    <meta name="author" content="Cognifox">
+    <link rel="alternate" hreflang="x-default" href="https://cognifoxai.com/">
+    <link rel="alternate" hreflang="en" href="https://cognifoxai.com/">
+    <meta property="og:title" content="Contact Cognifox | Start Your Transformation">
+    <meta property="og:description"
+        content="Get in touch for a free operations audit. Let's build your autonomous future.">
+    <meta property="og:image" content="https://cognifoxai.com/images/logoweb.png">
+    <meta property="og:url" content="https://cognifoxai.com/contact.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/logoweb.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/logoweb.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/logoweb.png">
+    <link rel="shortcut icon" href="/images/logoweb.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "url": "https://cognifoxai.com",
+      "logo": "https://cognifoxai.com/images/logoweb.png",
+      "name": "Cognifox"
+    }
+    </script>
+    <title>Contact Us | Cognifox</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=6">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preload" href="images/logo.png" as="image">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .contact-split-section {
+            position: relative;
+            padding: 100px 5%;
+            background: #050505;
+            min-height: 800px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* Background Ambient Glow */
+        .contact-glow-bg {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.05), transparent 60%);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Container to hold Left & Right */
+        .contact-content-wrapper {
+            display: flex;
+            width: 100%;
+            max-width: 1600px;
+            /* Ultra-Wide Look */
+            gap: 80px;
+            position: relative;
+            z-index: 2;
+            align-items: flex-start;
+        }
+
+        /* --- LEFT COLUMN --- */
+        .contact-left {
+            flex: 1;
+            max-width: 650px;
+            padding-top: 80px;
+        }
+
+        /* Pill Badge */
+        .contact-badge-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            color: #ccc;
+            font-size: 0.85rem;
+            margin-bottom: 25px;
+        }
+
+        .split-title {
+            font-size: 3.5rem;
+            color: white;
+            margin-bottom: 15px;
+            line-height: 1.1;
+        }
+
+        .split-desc {
+            font-size: 1.1rem;
+            color: #888;
+            margin-bottom: 50px;
+        }
+
+        /* --- CARDS STACK --- */
+        .contact-cards-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* Individual Card */
+        .info-card-row {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 16px 20px;
+            border-radius: 16px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .info-card-row:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateX(5px);
+        }
+
+        /* Icons */
+        .icon-circle {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+        }
+
+        .card-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-info .label {
+            font-size: 0.8rem;
+            color: white;
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+
+        .card-info .value {
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        .arrow-circle {
+            color: #555;
+            transition: 0.3s;
+        }
+
+        .info-card-row:hover .arrow-circle {
+            color: #fff;
+            transform: translate(3px, -3px);
+        }
+
+
+        /* --- RIGHT COLUMN (FORM) --- */
+        .contact-right {
+            flex: 1.2;
+            padding-top: 60px;
+        }
+
+        .glass-modern-form {
+            /* UPDATED: Slightly more transparent background */
+            background: rgba(5, 5, 5, 0.0);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 30px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            /* Reduced gap */
+        }
+
+        .form-group,
+        .form-field {
+            margin: 0;
+            width: 100%;
+        }
+
+        .form-field label {
+            display: none;
+        }
+
+        /* --- THE INPUTS (UPDATED FOR WHITE TEXT) --- */
+        .glass-modern-form input,
+        .glass-modern-form textarea,
+        .dark-input {
+            width: 100%;
+
+            /* UPDATED: Lighter Glass Background */
+            background: rgba(255, 255, 255, 0.03);
+
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            /* Brighter border */
+            border-radius: 15px;
+
+            /* UPDATED: Chunky Padding */
+            padding: 18px 22px;
+
+            /* UPDATED: Bright White Text */
+            color: #ffffff !important;
+            font-size: 1rem;
+            font-family: inherit;
+            font-weight: 500;
+
+            transition: all 0.3s ease;
+        }
+
+        /* --- PLACEHOLDER VISIBILITY --- */
+        .glass-modern-form input::placeholder,
+        .glass-modern-form textarea::placeholder {
+            /* UPDATED: Visible Light Grey */
+            color: rgba(221, 221, 221, 0.7) !important;
+            opacity: 1;
+        }
+
+        /* Focus State */
+        .glass-modern-form input:focus,
+        .glass-modern-form textarea:focus,
+        .dark-input:focus {
+            background: rgba(151, 80, 80, 0.05);
+            border-color: #ffffff;
+            /* White border on click */
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+            /* White Glow */
+            outline: none;
+        }
+
+        /* Submit Button */
+        .btn-submit-white {
+            width: 100%;
+            background: #ffffff;
+            color: #000;
+            border: none;
+            padding: 16px;
+            /* Taller button */
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .btn-submit-white:hover {
+            background: #e0e0e0;
+            color: #000;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.1);
+        }
+
+        /* Order: Title -> Form -> Cards on Mobile */
+        @media (max-width: 1024px) {
+            .contact-split-section {
+                padding: 140px 5% 40px !important;
+            }
+
+            .contact-content-wrapper {
+                display: flex !important;
+                flex-direction: column !important;
+                gap: 20px !important;
+            }
+
+            .contact-left {
+                display: contents !important;
+                /* Allows internal items to be ordered relative to form */
+                padding-top: 0 !important;
+            }
+
+            .contact-badge-pill {
+                order: 1 !important;
+                width: fit-content !important;
+                margin: 0 auto 15px !important;
+                justify-content: center !important;
+            }
+
+            .split-title {
+                order: 2 !important;
+                font-size: 2.5rem;
+                text-align: center !important;
+                margin: 0 auto 10px !important;
+            }
+
+            .split-desc {
+                order: 3 !important;
+                text-align: center !important;
+                margin: 0 auto 30px !important;
+            }
+
+            .contact-right {
+                order: 4 !important;
+                width: 100% !important;
+                margin-bottom: 30px !important;
+                max-width: 100% !important;
+                padding-top: 0 !important;
+            }
+
+            .contact-cards-stack {
+                order: 5 !important;
+                width: 100% !important;
+            }
+        }
+    </style>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DRGJGGBXQX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-DRGJGGBXQX');
+    </script>
+</head>
+
+<body class="contact-page">
+    <!-- NAVBAR COMPONENT -->
+    <header id="navbar" class="navbar fixed top-0 left-0 w-full z-50 transition-all duration-300 py-6 bg-transparent">
+        <div class="w-full pl-0 pr-2 md:px-6 flex justify-between items-center relative z-50">
+
+            <!-- 1. LOGO (Left) -->
+            <a href="index.html" class="logo flex items-center gap-2 z-50 relative -ml-4 md:ml-0">
+                <img src="images/logo.png" alt="Cognifox Logo" class="h-24 w-auto">
+            </a>
+
+            <!-- 2. DESKTOP NAV LINKS (Middle, > 1280px) -->
+            <ul
+                class="nav-links hidden xl:flex items-center gap-12 list-none z-50 bg-white/[0.08] px-16 py-3 rounded-full border border-white/10 backdrop-blur-md">
+                <li>
+                    <a href="index.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">home
+                        page</a>
+                </li>
+                <li class="dropdown-parent group relative">
+                    <a href="#"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide flex items-center gap-1 py-2 cursor-pointer">
+                        Services
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="opacity-70 group-hover:rotate-180 transition-transform duration-200">
+                            <path d="m6 9 6 6 6-6" />
+                        </svg>
+                    </a>
+                    <!-- Dropdown Menu -->
+                    <ul class="dropdown-menu">
+                        <li><a href="service-voice-ai.html">Voice AI Agents</a></li>
+                        <li><a href="chat-bot.html">Chat Bots</a></li>
+                        <li><a href="automation.html">Workflow Automation</a></li>
+                        <li><a href="web-development.html">Web Development</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="About Us.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">About
+                        Us</a>
+                </li>
+                <li>
+                    <a href="blog.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">Insights</a>
+                </li>
+                <li>
+                    <a href="FAQ.html"
+                        class="text-white/80 hover:text-white transition-colors text-sm font-medium tracking-wide block py-2">FAQ</a>
+                </li>
+            </ul>
+
+            <!-- 3. RIGHT SIDE: Contact Button & Hamburger -->
+            <div class="flex items-center gap-4 z-50 nav-right-alignment">
+
+            <!-- Language Switcher -->
+            <div
+                class="flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-2 py-1 backdrop-blur-sm mr-2">
+                <a href="contact.html"
+                    class="text-[10px] font-bold tracking-tighter text-white bg-white/10 rounded-full px-2 py-1">EN</a>
+                <a href="fr/contact.html"
+                    class="text-[10px] font-medium tracking-tighter text-white/50 hover:text-white transition-colors px-2 py-1">FR</a>
+            </div>
+
+                <!-- Contact Us Button (Always Visible) -->
+                <div class="nav-actions flex items-center">
+                    <a href="contact.html"
+                        class="bg-white text-black px-8 py-3 rounded-full text-base font-bold hover:bg-gray-200 transition-transform active:scale-95 shadow-lg">
+                        Contact Us
+                    </a>
+                </div>
+
+                <!-- Hamburger Button (Visible < 1536px) -->
+                <button id="mobile-menu-btn" class="hamburger-menu xl:hidden text-white focus:outline-none relative"
+                    aria-label="Toggle Menu">
+                    <svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                        <line x1="4" y1="18" x2="20" y2="18"></line>
+                    </svg>
+                    <svg id="icon-close" class="hidden" xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M18 6 6 18"></path>
+                        <path d="m6 6 12 12"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- 5. MOBILE FULLSCREEN MENU OVERLAY (PREMIUM) -->
+        <div id="mobile-menu" class="mobile-menu-overlay">
+            <button class="mobile-menu-close" aria-label="Close Menu">&times;</button>
+            <nav class="mobile-nav-links">
+                <a href="index.html" class="mobile-link">Home Page</a>
+                <a href="service-voice-ai.html" class="mobile-link">Voice AI Agents</a>
+                <a href="chat-bot.html" class="mobile-link">Chat Bots</a>
+                <a href="automation.html" class="mobile-link">Workflow Automation</a>
+                <a href="web-development.html" class="mobile-link">Web Development</a>
+                <a href="About Us.html" class="mobile-link">About Us</a>
+                <a href="blog.html" class="mobile-link">Insights</a>
+                <a href="FAQ.html" class="mobile-link">FAQ</a>
+                <a href="contact.html" class="mobile-link mobile-contact-btn">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- NEW CONTACT SPLIT LAYOUT -->
+    <section class="contact-split-section">
+
+
+        <div class="contact-glow-bg"></div>
+
+        <div class="contact-content-wrapper">
+
+            <div class="contact-left animate-on-scroll">
+
+                <h1 class="split-title">Get in touch</h1>
+                <p class="split-desc">
+                    Have questions or ready to transform your business with AI automation?
+                </p>
+
+                <div class="contact-cards-stack">
+
+                    <a href="mailto:hello@cognifoxai.com" class="info-card-row">
+                        <div class="icon-circle">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect width="20" height="16" x="2" y="4" rx="2" />
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="label">Email us</span>
+                            <span class="value">hello@cognifoxai.com</span>
+                        </div>
+                        <div class="arrow-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
+                        </div>
+                    </a>
+
+                    <a href="tel:+15551234567" class="info-card-row">
+                        <div class="icon-circle">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="label">Call us</span>
+                            <span class="value">+212 764821764</span>
+                        </div>
+                        <div class="arrow-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
+                        </div>
+                    </a>
+
+                    <div class="info-card-row">
+                        <div class="icon-circle">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="label">Our location</span>
+                            <span class="value">Morocco</span>
+                        </div>
+                        <div class="arrow-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="contact-right animate-on-scroll delay-200">
+                <form class="glass-modern-form" id="contact-form">
+
+                    <div class="form-group">
+                        <input type="text" name="name" class="dark-input" placeholder="Full Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" name="email" class="dark-input" placeholder="Email Address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" name="budget" class="dark-input" placeholder="Estimated Budget" required>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea name="message" class="dark-input" rows="13"
+                            placeholder="Tell us about your project..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit-white">Submit Request</button>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <div style="height: 100px;"></div>
+
+    <footer id="global-footer"></footer>
+
+    <script src="js/components.js" defer></script>
+    <script src="js/form-handler.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <!-- <script src="js/chat-bubble.js"></script> --> <!-- Chatbot disabled until HTTPS webhook is ready -->
+</body>
+
+</html>
